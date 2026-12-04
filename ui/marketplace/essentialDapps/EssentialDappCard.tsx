@@ -1,9 +1,9 @@
 
 import { route } from 'nextjs-routes';
 
-import { Button } from '@luxfi/ui/button';
+import { Button } from '@luxdao/ui/button';
 import { useColorModeValue } from 'toolkit/next/color-mode';
-import { Image } from '@luxfi/ui/image';
+import { Image } from '@luxdao/ui/image';
 import { LinkOverlay, LinkBox } from 'toolkit/next/link';
 
 type Props = {

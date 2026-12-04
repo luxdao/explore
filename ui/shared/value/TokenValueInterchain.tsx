@@ -1,6 +1,6 @@
 import React from 'react';
 
-import type { TokenInfo } from '@luxfi/interchain-indexer-types';
+import type { TokenInfo } from '@luxdao/interchain-indexer-types';
 import type { ExternalChain } from 'types/externalChains';
 
 import type { EntityProps as TokenEntityProps } from 'ui/shared/entities/token/TokenEntity';

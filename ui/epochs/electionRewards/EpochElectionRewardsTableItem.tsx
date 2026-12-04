@@ -2,9 +2,9 @@ import React from 'react';
 
 import type { CeloEpochDetails, CeloEpochElectionReward } from 'types/api/epochs';
 
-import { IconButton } from '@luxfi/ui/icon-button';
-import { Skeleton } from '@luxfi/ui/skeleton';
-import { TableCell, TableRow } from '@luxfi/ui/table';
+import { IconButton } from '@luxdao/ui/icon-button';
+import { Skeleton } from '@luxdao/ui/skeleton';
+import { TableCell, TableRow } from '@luxdao/ui/table';
 import { useDisclosure } from 'toolkit/hooks/useDisclosure';
 import EpochRewardTypeTag from 'ui/shared/EpochRewardTypeTag';
 import IconSvg from 'ui/shared/IconSvg';

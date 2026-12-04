@@ -2,8 +2,8 @@ import React from 'react';
 
 import config from 'configs/app';
 import { currencyUnits } from 'lib/units';
-import { AccordionRoot } from '@luxfi/ui/accordion';
-import { Heading } from '@luxfi/ui/heading';
+import { AccordionRoot } from '@luxdao/ui/accordion';
+import { Heading } from '@luxdao/ui/heading';
 
 import GasTrackerFaqItem from './GasTrackerFaqItem';
 

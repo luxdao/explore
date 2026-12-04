@@ -1,7 +1,7 @@
 import dynamic from 'next/dynamic';
 import React from 'react';
 
-import { Skeleton } from '@luxfi/ui/skeleton';
+import { Skeleton } from '@luxdao/ui/skeleton';
 
 const Identicon = dynamic<{ bg: string; string: string; size: number }>(
   async() => {

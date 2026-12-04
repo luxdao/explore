@@ -1,5 +1,5 @@
-import { Input } from '@luxfi/ui/input';
-import { Skeleton } from '@luxfi/ui/skeleton';
+import { Input } from '@luxdao/ui/input';
+import { Skeleton } from '@luxdao/ui/skeleton';
 import React from 'react';
 
 import { getPChain } from 'configs/app/chainRegistry';

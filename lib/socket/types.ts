@@ -1,5 +1,5 @@
-import type * as multichain from '@luxfi/multichain-aggregator-types';
-import type * as zetaChainCCTXType from '@luxfi/zetachain-cctx-types';
+import type * as multichain from '@luxdao/multichain-aggregator-types';
+import type * as zetaChainCCTXType from '@luxdao/zetachain-cctx-types';
 import type { AddressCoinBalanceHistoryItem, AddressTokensBalancesSocketMessage } from 'types/api/address';
 import type { NewArbitrumBatchSocketResponse } from 'types/api/arbitrumL2';
 import type { NewBlockSocketResponse } from 'types/api/block';

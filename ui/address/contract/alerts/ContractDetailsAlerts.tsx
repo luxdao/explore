@@ -1,4 +1,4 @@
-import { Alert } from '@luxfi/ui/alert';
+import { Alert } from '@luxdao/ui/alert';
 import React from 'react';
 
 import type { SocketMessage } from 'lib/socket/types';

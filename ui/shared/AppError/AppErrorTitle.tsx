@@ -1,6 +1,6 @@
 import React from 'react';
 
-import { Heading } from '@luxfi/ui/heading';
+import { Heading } from '@luxdao/ui/heading';
 
 interface Props {
   title: string;

@@ -3,8 +3,8 @@ import React from 'react';
 import config from 'configs/app';
 import useApiQuery from 'lib/api/useApiQuery';
 import { HOMEPAGE_STATS } from 'stubs/stats';
-import { Image } from '@luxfi/ui/image';
-import { Skeleton } from '@luxfi/ui/skeleton';
+import { Image } from '@luxdao/ui/image';
+import { Skeleton } from '@luxdao/ui/skeleton';
 
 import TokenLogoPlaceholder from './TokenLogoPlaceholder';
 

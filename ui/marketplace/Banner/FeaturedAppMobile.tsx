@@ -4,11 +4,11 @@ import React from 'react';
 import type { MarketplaceApp } from 'types/client/marketplace';
 
 import { useColorModeValue } from 'toolkit/next/color-mode';
-import { Heading } from '@luxfi/ui/heading';
-import { IconButton } from '@luxfi/ui/icon-button';
-import { Image } from '@luxfi/ui/image';
+import { Heading } from '@luxdao/ui/heading';
+import { IconButton } from '@luxdao/ui/icon-button';
+import { Image } from '@luxdao/ui/image';
 import { Link, LinkBox } from 'toolkit/next/link';
-import { Skeleton } from '@luxfi/ui/skeleton';
+import { Skeleton } from '@luxdao/ui/skeleton';
 
 import FavoriteIcon from '../FavoriteIcon';
 import MarketplaceAppCardLink from '../MarketplaceAppCardLink';

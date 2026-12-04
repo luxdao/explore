@@ -1,7 +1,7 @@
 import React from 'react';
 
-import { CloseButton } from '@luxfi/ui/close-button';
-import { Tooltip } from '@luxfi/ui/tooltip';
+import { CloseButton } from '@luxdao/ui/close-button';
+import { Tooltip } from '@luxdao/ui/tooltip';
 
 type Props = {
   onClick: () => void;

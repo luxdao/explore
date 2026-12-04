@@ -2,7 +2,7 @@ import React from 'react';
 
 import { ENVS_MAP } from 'playwright/fixtures/mockEnvs';
 import { test, expect } from 'playwright/lib';
-import { TabsRoot } from '@luxfi/ui/tabs';
+import { TabsRoot } from '@luxdao/ui/tabs';
 
 import IconButton from './IconButton';
 

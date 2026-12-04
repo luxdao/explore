@@ -1,6 +1,6 @@
 import React from 'react';
 
-import { Tooltip } from '@luxfi/ui/tooltip';
+import { Tooltip } from '@luxdao/ui/tooltip';
 import IconSvg from 'ui/shared/IconSvg';
 
 interface Props {

@@ -7,8 +7,8 @@ import { route } from 'nextjs/routes';
 
 import { getTokenTypeName } from 'lib/token/tokenTypes';
 import { Link } from 'toolkit/next/link';
-import { Skeleton } from '@luxfi/ui/skeleton';
-import { Tag } from '@luxfi/ui/tag';
+import { Skeleton } from '@luxdao/ui/skeleton';
+import { Tag } from '@luxdao/ui/tag';
 import NftEntity from 'ui/shared/entities/nft/NftEntity';
 import TokenEntity from 'ui/shared/entities/token/TokenEntity';
 import NftMedia from 'ui/shared/nft/NftMedia';

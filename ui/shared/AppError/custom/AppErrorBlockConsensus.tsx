@@ -2,7 +2,7 @@ import React from 'react';
 
 import { route } from 'nextjs-routes';
 
-import { Button } from '@luxfi/ui/button';
+import { Button } from '@luxdao/ui/button';
 import { Link } from 'toolkit/next/link';
 
 import AppErrorIcon from '../AppErrorIcon';

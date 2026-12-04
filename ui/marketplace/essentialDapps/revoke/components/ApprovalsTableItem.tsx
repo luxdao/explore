@@ -3,9 +3,9 @@ import { useCallback, useState } from 'react';
 import type { EssentialDappsChainConfig } from 'types/client/marketplace';
 import type { AllowanceType } from 'types/client/revoke';
 
-import { Button } from '@luxfi/ui/button';
-import { Skeleton } from '@luxfi/ui/skeleton';
-import { TableRow, TableCell } from '@luxfi/ui/table';
+import { Button } from '@luxdao/ui/button';
+import { Skeleton } from '@luxdao/ui/skeleton';
+import { TableRow, TableCell } from '@luxdao/ui/table';
 import AddressEntity from 'ui/shared/entities/address/AddressEntity';
 import TokenEntity from 'ui/shared/entities/token/TokenEntity';
 import NumberEntity from 'ui/shared/NumberEntity';

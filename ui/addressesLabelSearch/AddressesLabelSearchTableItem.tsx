@@ -2,8 +2,8 @@ import React from 'react';
 
 import type { AddressesItem } from 'types/api/addresses';
 
-import { Skeleton } from '@luxfi/ui/skeleton';
-import { TableCell, TableRow } from '@luxfi/ui/table';
+import { Skeleton } from '@luxdao/ui/skeleton';
+import { TableCell, TableRow } from '@luxdao/ui/table';
 import AddressEntity from 'ui/shared/entities/address/AddressEntity';
 import NativeCoinValue from 'ui/shared/value/NativeCoinValue';
 

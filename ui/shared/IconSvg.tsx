@@ -2,7 +2,7 @@ import { type IconName } from 'public/icons/name';
 import React from 'react';
 
 import config from 'configs/app';
-import { Skeleton } from '@luxfi/ui/skeleton';
+import { Skeleton } from '@luxdao/ui/skeleton';
 
 export const href = config.app.spriteHash ? `/icons/sprite.${ config.app.spriteHash }.svg` : '/icons/sprite.svg';
 

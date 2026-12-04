@@ -1,10 +1,10 @@
-import { Heading } from '@luxfi/ui/heading';
-import { IconButton } from '@luxfi/ui/icon-button';
-import { Skeleton } from '@luxfi/ui/skeleton';
-import { Tooltip } from '@luxfi/ui/tooltip';
+import { Heading } from '@luxdao/ui/heading';
+import { IconButton } from '@luxdao/ui/icon-button';
+import { Skeleton } from '@luxdao/ui/skeleton';
+import { Tooltip } from '@luxdao/ui/tooltip';
 import React from 'react';
 
-import type * as multichain from '@luxfi/multichain-aggregator-types';
+import type * as multichain from '@luxdao/multichain-aggregator-types';
 import type { ClusterChainConfig } from 'types/multichain';
 
 import useIsMobile from 'lib/hooks/useIsMobile';

@@ -1,8 +1,8 @@
 // Cross-chain bridge/teleporter page for the Lux multi-chain explorer.
 // Shows cross-chain transfers between Primary Network chains and sovereign L1s.
 
-import { Skeleton } from '@luxfi/ui/skeleton';
-import { Tag } from '@luxfi/ui/tag';
+import { Skeleton } from '@luxdao/ui/skeleton';
+import { Tag } from '@luxdao/ui/tag';
 import React from 'react';
 
 import config from 'configs/app';

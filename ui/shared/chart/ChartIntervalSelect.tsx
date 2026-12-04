@@ -2,10 +2,10 @@ import React from 'react';
 
 import type { StatsInterval, StatsIntervalIds } from 'types/client/stats';
 
-import { createListCollection } from '@luxfi/ui/select';
-import { Select } from '@luxfi/ui/select';
-import { Skeleton } from '@luxfi/ui/skeleton';
-import type { TagProps } from '@luxfi/ui/tag';
+import { createListCollection } from '@luxdao/ui/select';
+import { Select } from '@luxdao/ui/select';
+import { Skeleton } from '@luxdao/ui/skeleton';
+import type { TagProps } from '@luxdao/ui/tag';
 import TagGroupSelect from 'ui/shared/tagGroupSelect/TagGroupSelect';
 import { STATS_INTERVALS } from 'ui/stats/constants';
 

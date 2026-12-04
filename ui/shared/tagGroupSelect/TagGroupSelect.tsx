@@ -1,7 +1,7 @@
 import React from 'react';
 
-import type { TagProps } from '@luxfi/ui/tag';
-import { Tag } from '@luxfi/ui/tag';
+import type { TagProps } from '@luxdao/ui/tag';
+import { Tag } from '@luxdao/ui/tag';
 
 type Props<T extends string> = {
   items: Array<{ id: T; title: string }>;

@@ -3,10 +3,10 @@
 // e.g. https://hanzo.id for the Hanzo build); popover shows account, wallet,
 // settings, and logout.
 
-import type { ButtonProps } from '@luxfi/ui/button';
-import { Button } from '@luxfi/ui/button';
-import { PopoverBody, PopoverContent, PopoverRoot, PopoverTrigger } from '@luxfi/ui/popover';
-import { Separator } from '@luxfi/ui/separator';
+import type { ButtonProps } from '@luxdao/ui/button';
+import { Button } from '@luxdao/ui/button';
+import { PopoverBody, PopoverContent, PopoverRoot, PopoverTrigger } from '@luxdao/ui/popover';
+import { Separator } from '@luxdao/ui/separator';
 import React from 'react';
 
 import config from 'configs/app';

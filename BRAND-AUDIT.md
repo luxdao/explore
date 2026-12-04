@@ -1,6 +1,6 @@
-# Brand Audit — luxfi/explore
+# Brand Audit — lux.network/explore
 
-**Rule:** luxfi/explore committed source contains only Lux brand. Per-chain
+**Rule:** lux.network/explore committed source contains only Lux brand. Per-chain
 identity for subnets on Lux primary network (Zoo, Hanzo, SPC, Pars) is
 permitted as network metadata. No external-org explorer recipes, no Liquidity
 references.
@@ -17,7 +17,7 @@ references.
 
 | Path | Why removed |
 |------|-------------|
-| `.env.example.hanzo` | Configured the image to be built and served as **Hanzo Explorer** under Hanzo's domain. That makes luxfi/explore a Hanzo brand surface — not allowed. |
+| `.env.example.hanzo` | Configured the image to be built and served as **Hanzo Explorer** under Hanzo's domain. That makes lux.network/explore a Hanzo brand surface — not allowed. |
 | `.env.example.zoo` | Same as above for Zoo. |
 | `.env.example.pars` | Same as above for Pars. |
 | `Dockerfile.liquidity` | Liquidity is regulated US securities — must NEVER appear in OSS Lux. |

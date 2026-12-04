@@ -1,7 +1,7 @@
 import React from 'react';
 
-import { Field } from '@luxfi/ui/field';
-import { Input } from '@luxfi/ui/input';
+import { Field } from '@luxdao/ui/field';
+import { Input } from '@luxdao/ui/input';
 
 import { Section, Container, SectionHeader, SamplesStack, Sample, SectionSubHeader } from './parts';
 

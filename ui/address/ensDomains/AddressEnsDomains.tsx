@@ -2,17 +2,17 @@ import type { UseQueryResult } from '@tanstack/react-query';
 import { clamp } from 'es-toolkit';
 import React from 'react';
 
-import type * as bens from '@luxfi/bens-types';
+import type * as bens from '@luxdao/bens-types';
 
 import { route } from 'nextjs-routes';
 
 import type { ResourceError } from 'lib/api/resources';
 import dayjs from 'lib/date/dayjs';
-import { Button } from '@luxfi/ui/button';
+import { Button } from '@luxdao/ui/button';
 import { Link } from 'toolkit/next/link';
-import { PopoverBody, PopoverContent, PopoverRoot, PopoverTrigger } from '@luxfi/ui/popover';
-import { Skeleton } from '@luxfi/ui/skeleton';
-import { Tooltip } from '@luxfi/ui/tooltip';
+import { PopoverBody, PopoverContent, PopoverRoot, PopoverTrigger } from '@luxdao/ui/popover';
+import { Skeleton } from '@luxdao/ui/skeleton';
+import { Tooltip } from '@luxdao/ui/tooltip';
 import { useDisclosure } from 'toolkit/hooks/useDisclosure';
 import EnsEntity from 'ui/shared/entities/ens/EnsEntity';
 import IconSvg from 'ui/shared/IconSvg';

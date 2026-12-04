@@ -4,9 +4,9 @@ import type { Address } from 'types/api/address';
 
 import config from 'configs/app';
 import hexToUtf8 from 'lib/hexToUtf8';
-import type { SelectOption } from '@luxfi/ui/select';
-import { createListCollection, Select } from '@luxfi/ui/select';
-import { Skeleton } from '@luxfi/ui/skeleton';
+import type { SelectOption } from '@luxdao/ui/select';
+import { createListCollection, Select } from '@luxdao/ui/select';
+import { Skeleton } from '@luxdao/ui/skeleton';
 import CopyToClipboard from 'ui/shared/CopyToClipboard';
 import RawDataSnippet from 'ui/shared/RawDataSnippet';
 

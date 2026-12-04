@@ -2,8 +2,8 @@ import React, { useCallback } from 'react';
 
 import type { TransactionTag } from 'types/api/account';
 
-import { TableCell, TableRow } from '@luxfi/ui/table';
-import { Tag } from '@luxfi/ui/tag';
+import { TableCell, TableRow } from '@luxdao/ui/table';
+import { Tag } from '@luxdao/ui/tag';
 import TxEntity from 'ui/shared/entities/tx/TxEntity';
 import TableItemActionButtons from 'ui/shared/TableItemActionButtons';
 

@@ -2,7 +2,7 @@
 # Public ingress for the Lux mainnet explorer frontend.
 #
 # explore.lux.network is served by the dedicated Next.js deployment
-# `explore-fe-lux` (ghcr.io/luxfi/explore), NOT the Go `explorer` binary. The
+# `explore-fe-lux` (oci.hanzo.ai/luxdao/explore), NOT the Go `explorer` binary. The
 # Go binary only backs the API host api-explore.lux.network (separate ingress,
 # ingress-api-mainnet.yaml). explore-fe-lux is self-contained: it renders every
 # app page, serves /assets/envs.js from its own make_envs at startup, and

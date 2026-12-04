@@ -1,7 +1,7 @@
-import type { ButtonProps } from '@luxfi/ui/button';
-import { Button } from '@luxfi/ui/button';
-import { PopoverTrigger } from '@luxfi/ui/popover';
-import { Tooltip } from '@luxfi/ui/tooltip';
+import type { ButtonProps } from '@luxdao/ui/button';
+import { Button } from '@luxdao/ui/button';
+import { PopoverTrigger } from '@luxdao/ui/popover';
+import { Tooltip } from '@luxdao/ui/tooltip';
 import React from 'react';
 
 import { getFeaturePayload } from 'configs/app/features/types';

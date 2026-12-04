@@ -1,11 +1,11 @@
 import React from 'react';
 
-import type { InterchainMessage } from '@luxfi/interchain-indexer-types';
+import type { InterchainMessage } from '@luxdao/interchain-indexer-types';
 
 import useApiQuery from 'lib/api/useApiQuery';
 import { INTERCHAIN_MESSAGE } from 'stubs/interchainIndexer';
 import { generateListStub } from 'stubs/utils';
-import { CollapsibleList } from '@luxfi/ui/collapsible';
+import { CollapsibleList } from '@luxdao/ui/collapsible';
 import * as DetailedInfo from 'ui/shared/DetailedInfo/DetailedInfo';
 
 import TxDetailsCrossChainMessage from './TxDetailsCrossChainMessage';

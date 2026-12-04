@@ -3,7 +3,7 @@ import React from 'react';
 import config from 'configs/app';
 import { layerLabels } from 'lib/rollups/utils';
 import { SocketProvider } from 'lib/socket/context';
-import { Heading } from '@luxfi/ui/heading';
+import { Heading } from '@luxdao/ui/heading';
 import AdaptiveTabs from 'toolkit/components/AdaptiveTabs/AdaptiveTabs';
 import LatestOptimisticDeposits from 'ui/home/latestDeposits/LatestOptimisticDeposits';
 import LatestTxs from 'ui/home/LatestTxs';

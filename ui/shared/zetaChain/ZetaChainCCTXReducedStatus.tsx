@@ -1,6 +1,6 @@
 import React from 'react';
 
-import { CctxStatusReduced } from '@luxfi/zetachain-cctx-types';
+import { CctxStatusReduced } from '@luxdao/zetachain-cctx-types';
 
 import StatusTag, { type StatusTagType } from 'ui/shared/statusTag/StatusTag';
 

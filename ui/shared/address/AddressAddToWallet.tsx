@@ -1,7 +1,7 @@
-import { IconButton } from '@luxfi/ui/icon-button';
-import { Skeleton } from '@luxfi/ui/skeleton';
-import { toaster } from '@luxfi/ui/toaster';
-import { Tooltip } from '@luxfi/ui/tooltip';
+import { IconButton } from '@luxdao/ui/icon-button';
+import { Skeleton } from '@luxdao/ui/skeleton';
+import { toaster } from '@luxdao/ui/toaster';
+import { Tooltip } from '@luxdao/ui/tooltip';
 import React from 'react';
 import type { WatchAssetParams } from 'viem';
 

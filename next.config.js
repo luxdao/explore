@@ -16,7 +16,7 @@ const rewrites = require('./nextjs/rewrites');
 // 7.3.0 x2). A context published at module scope is per-copy, so `PopperAnchor`
 // read the empty default and called `refs.setReference` on `undefined` once per
 // tooltip trigger — 932 uncaught errors on the home page alone.
-const { withLuxUi } = require('@luxfi/ui/next');
+const { withLuxUi } = require('@luxdao/ui/next');
 
 /** @type {import('next').NextConfig} */
 const moduleExports = {
@@ -76,7 +76,7 @@ const moduleExports = {
   redirects,
   headers,
   typescript: {
-    // @luxfi/ui + @hanzogui type mismatches with existing codebase.
+    // @luxdao/ui + @hanzogui type mismatches with existing codebase.
     ignoreBuildErrors: true,
   },
   output: 'standalone',

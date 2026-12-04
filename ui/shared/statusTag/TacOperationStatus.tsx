@@ -1,9 +1,9 @@
 import React from 'react';
 
-import * as tac from '@luxfi/tac-operation-lifecycle-types';
+import * as tac from '@luxdao/tac-operation-lifecycle-types';
 
 import { getTacOperationStatus } from 'lib/operations/tac';
-import { Tooltip } from '@luxfi/ui/tooltip';
+import { Tooltip } from '@luxdao/ui/tooltip';
 
 import StatusTag from './StatusTag';
 

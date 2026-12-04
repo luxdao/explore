@@ -1,8 +1,8 @@
 import React from 'react';
 
-import { IconButton } from '@luxfi/ui/icon-button';
+import { IconButton } from '@luxdao/ui/icon-button';
 import { Link } from 'toolkit/next/link';
-import { Tooltip } from '@luxfi/ui/tooltip';
+import { Tooltip } from '@luxdao/ui/tooltip';
 
 import IconSvg from '../IconSvg';
 

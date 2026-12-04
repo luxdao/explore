@@ -1,8 +1,8 @@
 import React from 'react';
 
 import { cn } from 'lib/utils/cn';
-import { Badge } from '@luxfi/ui/badge';
-import { Skeleton } from '@luxfi/ui/skeleton';
+import { Badge } from '@luxdao/ui/badge';
+import { Skeleton } from '@luxdao/ui/skeleton';
 
 interface Props {
   methodId: string;

@@ -4,8 +4,8 @@ import type { NFTTokenType, TokenType } from 'types/api/token';
 import type { ClusterChainConfig } from 'types/multichain';
 
 import { getTokenTypes } from 'lib/token/tokenTypes';
-import { Button } from '@luxfi/ui/button';
-import { Checkbox, CheckboxGroup } from '@luxfi/ui/checkbox';
+import { Button } from '@luxdao/ui/button';
+import { Checkbox, CheckboxGroup } from '@luxdao/ui/checkbox';
 
 type Props<T extends TokenType | NFTTokenType> = {
   onChange: (nextValue: Array<T>) => void;

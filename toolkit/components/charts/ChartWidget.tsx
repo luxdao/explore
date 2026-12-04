@@ -6,10 +6,10 @@ import type { AxesConfigFn, TimeChartData } from './types';
 import RepeatIcon from 'icons/repeat.svg';
 import { cn } from 'lib/utils/cn';
 
-import { IconButton } from '@luxfi/ui/icon-button';
-import { Link } from '@luxfi/ui/link';
-import { Skeleton } from '@luxfi/ui/skeleton';
-import { Tooltip } from '@luxfi/ui/tooltip';
+import { IconButton } from '@luxdao/ui/icon-button';
+import { Link } from '@luxdao/ui/link';
+import { Skeleton } from '@luxdao/ui/skeleton';
+import { Tooltip } from '@luxdao/ui/tooltip';
 import { ChartWidgetContent } from './ChartWidgetContent';
 import { ChartLegend } from './parts/ChartLegend';
 import type { ChartMenuItemId } from './parts/ChartMenu';

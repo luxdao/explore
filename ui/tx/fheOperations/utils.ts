@@ -1,6 +1,6 @@
 import type { FheOperationType } from 'types/api/fheOperations';
 
-import type { BadgeProps } from '@luxfi/ui/badge';
+import type { BadgeProps } from '@luxdao/ui/badge';
 
 // Maps FHE operation types to Explorer color palette
 export function getTypeColor(type: FheOperationType): BadgeProps['colorPalette'] {

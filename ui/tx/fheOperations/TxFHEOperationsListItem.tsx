@@ -3,8 +3,8 @@ import React from 'react';
 
 import type { FheOperation } from 'types/api/fheOperations';
 
-import { Badge } from '@luxfi/ui/badge';
-import { Skeleton } from '@luxfi/ui/skeleton';
+import { Badge } from '@luxdao/ui/badge';
+import { Skeleton } from '@luxdao/ui/skeleton';
 import AddressEntity from 'ui/shared/entities/address/AddressEntity';
 import ListItemMobile from 'ui/shared/ListItemMobile/ListItemMobile';
 import { getTypeColor } from 'ui/tx/fheOperations/utils';

@@ -1,5 +1,5 @@
-import { Rating } from '@luxfi/ui/rating';
-import { toaster } from '@luxfi/ui/toaster';
+import { Rating } from '@luxdao/ui/rating';
+import { toaster } from '@luxdao/ui/toaster';
 import { useQueryClient } from '@tanstack/react-query';
 import React from 'react';
 

@@ -1,10 +1,10 @@
 import React from 'react';
 
 import config from 'configs/app';
-import { Alert } from '@luxfi/ui/alert';
+import { Alert } from '@luxdao/ui/alert';
 import { Link } from 'toolkit/next/link';
-import { Skeleton } from '@luxfi/ui/skeleton';
-import { TableCell, TableRow } from '@luxfi/ui/table';
+import { Skeleton } from '@luxdao/ui/skeleton';
+import { TableCell, TableRow } from '@luxdao/ui/table';
 
 const flashblocksFeature = config.features.flashblocks;
 

@@ -1,9 +1,9 @@
-import { Alert } from '@luxfi/ui/alert';
-import { Button } from '@luxfi/ui/button';
-import { DialogBody, DialogContent, DialogHeader, DialogRoot } from '@luxfi/ui/dialog';
-import { Heading } from '@luxfi/ui/heading';
-import { PopoverRoot, PopoverBody, PopoverContent, PopoverTrigger } from '@luxfi/ui/popover';
-import { Skeleton } from '@luxfi/ui/skeleton';
+import { Alert } from '@luxdao/ui/alert';
+import { Button } from '@luxdao/ui/button';
+import { DialogBody, DialogContent, DialogHeader, DialogRoot } from '@luxdao/ui/dialog';
+import { Heading } from '@luxdao/ui/heading';
+import { PopoverRoot, PopoverBody, PopoverContent, PopoverTrigger } from '@luxdao/ui/popover';
+import { Skeleton } from '@luxdao/ui/skeleton';
 import React from 'react';
 
 import type { SmartContractExternalLibrary } from 'types/api/contract';

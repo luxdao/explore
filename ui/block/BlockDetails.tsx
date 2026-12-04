@@ -1,6 +1,6 @@
-import { CollapsibleDetails } from '@luxfi/ui/collapsible';
-import { Skeleton } from '@luxfi/ui/skeleton';
-import { Tooltip } from '@luxfi/ui/tooltip';
+import { CollapsibleDetails } from '@luxdao/ui/collapsible';
+import { Skeleton } from '@luxdao/ui/skeleton';
+import { Tooltip } from '@luxdao/ui/tooltip';
 import BigNumber from 'bignumber.js';
 import { capitalize } from 'es-toolkit';
 import { useRouter } from 'next/router';

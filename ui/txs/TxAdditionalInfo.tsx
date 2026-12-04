@@ -2,9 +2,9 @@ import React from 'react';
 
 import type { Transaction } from 'types/api/transaction';
 
-import { DialogContent, DialogHeader, DialogRoot, DialogTrigger, DialogBody } from '@luxfi/ui/dialog';
-import { Heading } from '@luxfi/ui/heading';
-import { PopoverBody, PopoverContent, PopoverRoot, PopoverTrigger } from '@luxfi/ui/popover';
+import { DialogContent, DialogHeader, DialogRoot, DialogTrigger, DialogBody } from '@luxdao/ui/dialog';
+import { Heading } from '@luxdao/ui/heading';
+import { PopoverBody, PopoverContent, PopoverRoot, PopoverTrigger } from '@luxdao/ui/popover';
 import AdditionalInfoButton from 'ui/shared/AdditionalInfoButton';
 
 import TxAdditionalInfoContainer from './TxAdditionalInfoContainer';

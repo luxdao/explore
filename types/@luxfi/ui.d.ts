@@ -1,4 +1,4 @@
-declare module '@luxfi/ui/skeleton' {
+declare module '@luxdao/ui/skeleton' {
   export const Skeleton: React.ForwardRefExoticComponent<any>;
   export const SkeletonCircle: React.ForwardRefExoticComponent<any>;
   export const SkeletonText: React.ForwardRefExoticComponent<any>;
@@ -8,12 +8,12 @@ declare module '@luxfi/ui/skeleton' {
   }
 }
 
-declare module '@luxfi/ui/button' {
+declare module '@luxdao/ui/button' {
   export const Button: React.ForwardRefExoticComponent<any>;
   export interface ButtonProps { [key: string]: any; }
 }
 
-declare module '@luxfi/ui/*' {
+declare module '@luxdao/ui/*' {
   const component: any;
   export default component;
   export const _: any;

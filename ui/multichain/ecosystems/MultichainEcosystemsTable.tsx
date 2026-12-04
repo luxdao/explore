@@ -1,11 +1,11 @@
 import React from 'react';
 
-import type * as multichain from '@luxfi/multichain-aggregator-types';
+import type * as multichain from '@luxdao/multichain-aggregator-types';
 import type { ChainMetricsSortingField, ChainMetricsSortingValue } from 'types/client/multichainAggregator';
 
 import multichainConfig from 'configs/multichain';
 import { MultichainProvider } from 'lib/contexts/multichain';
-import { TableBody, TableColumnHeader, TableColumnHeaderSortable, TableHeaderSticky, TableRoot, TableRow } from '@luxfi/ui/table';
+import { TableBody, TableColumnHeader, TableColumnHeaderSortable, TableHeaderSticky, TableRoot, TableRow } from '@luxdao/ui/table';
 import getNextSortValue from 'ui/shared/sort/getNextSortValue';
 
 import MultichainEcosystemsTableItem from './MultichainEcosystemsTableItem';

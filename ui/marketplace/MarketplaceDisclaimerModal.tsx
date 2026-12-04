@@ -3,8 +3,8 @@ import React from 'react';
 import { route } from 'nextjs-routes';
 
 import useIsMobile from 'lib/hooks/useIsMobile';
-import { Button } from '@luxfi/ui/button';
-import { DialogBody, DialogContent, DialogFooter, DialogHeader, DialogRoot } from '@luxfi/ui/dialog';
+import { Button } from '@luxdao/ui/button';
+import { DialogBody, DialogContent, DialogFooter, DialogHeader, DialogRoot } from '@luxdao/ui/dialog';
 import { Link } from 'toolkit/next/link';
 
 type Props = { isOpen: boolean; onClose: () => void; appId: string };

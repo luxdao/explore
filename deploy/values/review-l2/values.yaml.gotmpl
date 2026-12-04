@@ -22,7 +22,7 @@ frontend:
   enabled: true
   replicaCount: 1
   image:
-    repository: ghcr.io/luxfi/explore
+    repository: oci.hanzo.ai/luxdao/explore
     tag: review-{{ requiredEnv "GITHUB_REF_NAME_SLUG" }}
     pullPolicy: Always
   ingress:

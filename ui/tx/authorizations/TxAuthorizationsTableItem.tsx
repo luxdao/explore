@@ -3,8 +3,8 @@ import React from 'react';
 import type { TxAuthorization } from 'types/api/transaction';
 
 import config from 'configs/app';
-import { Skeleton } from '@luxfi/ui/skeleton';
-import { TableRow, TableCell } from '@luxfi/ui/table';
+import { Skeleton } from '@luxdao/ui/skeleton';
+import { TableRow, TableCell } from '@luxdao/ui/table';
 import AddressEntity from 'ui/shared/entities/address/AddressEntity';
 import TxAuthorizationStatus from 'ui/shared/statusTag/TxAuthorizationStatus';
 

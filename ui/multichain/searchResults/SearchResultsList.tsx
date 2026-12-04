@@ -1,7 +1,7 @@
 import React from 'react';
 import { useInView } from 'react-intersection-observer';
 
-import type * as multichain from '@luxfi/multichain-aggregator-types';
+import type * as multichain from '@luxdao/multichain-aggregator-types';
 
 import multichainConfig from 'configs/multichain';
 import useIsMobile from 'lib/hooks/useIsMobile';

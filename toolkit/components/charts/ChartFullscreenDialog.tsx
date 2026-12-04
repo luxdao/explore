@@ -3,10 +3,10 @@ import React from 'react';
 import type { Resolution, TimeChartData } from './types';
 
 import RepeatIcon from 'icons/repeat.svg';
-import { Heading } from '@luxfi/ui/heading';
+import { Heading } from '@luxdao/ui/heading';
 
-import { Button } from '@luxfi/ui/button';
-import { DialogBody, DialogContent, DialogHeader, DialogRoot } from '@luxfi/ui/dialog';
+import { Button } from '@luxdao/ui/button';
+import { DialogBody, DialogContent, DialogHeader, DialogRoot } from '@luxdao/ui/dialog';
 import { ChartWidgetContent } from './ChartWidgetContent';
 
 export interface Props {

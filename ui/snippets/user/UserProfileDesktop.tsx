@@ -1,4 +1,4 @@
-import type { ButtonProps } from '@luxfi/ui/button';
+import type { ButtonProps } from '@luxdao/ui/button';
 
 import config from 'configs/app';
 import UserProfileOidc from 'ui/snippets/user/profile/oidc/UserProfileDesktop';

@@ -6,7 +6,7 @@ import type { FormSubmitResultWalletClient } from '../types';
 
 import { route } from 'nextjs-routes';
 
-import { Alert } from '@luxfi/ui/alert';
+import { Alert } from '@luxdao/ui/alert';
 import { Link } from 'toolkit/next/link';
 
 interface Props {

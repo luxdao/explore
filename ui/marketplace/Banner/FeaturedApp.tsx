@@ -1,7 +1,7 @@
-import { Heading } from '@luxfi/ui/heading';
-import { IconButton } from '@luxfi/ui/icon-button';
-import { Image } from '@luxfi/ui/image';
-import { Skeleton } from '@luxfi/ui/skeleton';
+import { Heading } from '@luxdao/ui/heading';
+import { IconButton } from '@luxdao/ui/icon-button';
+import { Image } from '@luxdao/ui/image';
+import { Skeleton } from '@luxdao/ui/skeleton';
 import type { MouseEvent } from 'react';
 import React, { useCallback } from 'react';
 

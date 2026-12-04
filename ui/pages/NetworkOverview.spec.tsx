@@ -32,9 +32,9 @@ vi.mock('configs/app/chainRegistry', async(importOriginal) => ({
 // The brand-agnostic panels read the indexer, not the P-Chain, and the UI kit
 // needs its theme provider; neither is what is under test.
 vi.mock('ui/home/fallbacks/rpcDataContext', () => passthrough('HomeRpcDataContextProvider'));
-vi.mock('@luxfi/ui/heading', () => passthrough('Heading'));
-vi.mock('@luxfi/ui/skeleton', () => passthrough('Skeleton'));
-vi.mock('@luxfi/ui/tag', () => passthrough('Tag'));
+vi.mock('@luxdao/ui/heading', () => passthrough('Heading'));
+vi.mock('@luxdao/ui/skeleton', () => passthrough('Skeleton'));
+vi.mock('@luxdao/ui/tag', () => passthrough('Tag'));
 vi.mock('toolkit/next/link', () => passthrough('Link'));
 vi.mock('ui/home/HeroBanner', () => ({ 'default': () => null }));
 vi.mock('ui/home/Stats', () => ({ 'default': () => null }));

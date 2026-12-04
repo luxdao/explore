@@ -1,8 +1,8 @@
 {
-  "name": "@luxfi/explore",
+  "name": "@luxdao/explore",
   "version": "1.1.32",
   "private": false,
-  "homepage": "https://github.com/luxfi/explore#readme",
+  "homepage": "https://github.com/luxdao/explore#readme",
   "engines": {
     "node": ">=22.14.0",
     "npm": ">=10.9.0"
@@ -49,15 +49,15 @@
     "@hanzo/appearance": "^0.2.2",
     "@hanzo/event": "^0.3.37",
     "@helia/verified-fetch": "2.6.12",
-    "@luxfi/bens-types": "1.4.3",
-    "@luxfi/interchain-indexer-types": "0.0.10",
-    "@luxfi/multichain-aggregator-types": "2.1.2",
-    "@luxfi/points-types": "1.4.2",
-    "@luxfi/stats-types": "2.11.1",
-    "@luxfi/tac-operation-lifecycle-types": "1.1.0",
-    "@luxfi/ui": "7.4.10",
-    "@luxfi/visualizer-types": "0.2.0",
-    "@luxfi/zetachain-cctx-types": "1.0.1",
+    "@luxdao/bens-types": "1.4.3",
+    "@luxdao/interchain-indexer-types": "0.0.10",
+    "@luxdao/multichain-aggregator-types": "2.1.2",
+    "@luxdao/points-types": "1.4.2",
+    "@luxdao/stats-types": "2.11.1",
+    "@luxdao/tac-operation-lifecycle-types": "1.1.0",
+    "@luxdao/ui": "7.4.10",
+    "@luxdao/visualizer-types": "0.2.0",
+    "@luxdao/zetachain-cctx-types": "1.0.1",
     "@metamask/post-message-stream": "^7.0.0",
     "@metamask/providers": "^10.2.1",
     "@monaco-editor/react": "^4.7.0",
@@ -267,7 +267,7 @@
       "@hanzogui/z-index-stack": "3.0.2"
     },
     "patchedDependencies": {
-      "@luxfi/ui@7.4.10": "patches/@luxfi__ui@7.4.10.patch"
+      "@luxdao/ui@7.4.10": "patches/@luxfi__ui@7.4.10.patch"
     }
   },
   "packageManager": "pnpm@10.11.0"

@@ -1,7 +1,7 @@
 import React from 'react';
 
-import { Skeleton } from '@luxfi/ui/skeleton';
-import { Tooltip } from '@luxfi/ui/tooltip';
+import { Skeleton } from '@luxdao/ui/skeleton';
+import { Tooltip } from '@luxdao/ui/tooltip';
 
 interface Props extends React.HTMLAttributes<HTMLDivElement> {
   isLoading?: boolean;

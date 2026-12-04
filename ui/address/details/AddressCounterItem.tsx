@@ -8,7 +8,7 @@ import { route } from 'nextjs/routes';
 
 import type { ResourceError } from 'lib/api/resources';
 import { Link } from 'toolkit/next/link';
-import { Skeleton } from '@luxfi/ui/skeleton';
+import { Skeleton } from '@luxdao/ui/skeleton';
 
 interface Props {
   prop: keyof AddressCounters;

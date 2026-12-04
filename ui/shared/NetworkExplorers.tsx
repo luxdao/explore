@@ -3,7 +3,7 @@ import React from 'react';
 import type { NetworkExplorer as TNetworkExplorer } from 'types/networks';
 
 import config from 'configs/app';
-import { Image } from '@luxfi/ui/image';
+import { Image } from '@luxdao/ui/image';
 import { Link } from 'toolkit/next/link';
 import { stripTrailingSlash } from 'toolkit/utils/url';
 import IconSvg from 'ui/shared/IconSvg';

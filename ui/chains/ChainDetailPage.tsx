@@ -1,5 +1,5 @@
-import { Skeleton } from '@luxfi/ui/skeleton';
-import { Tag } from '@luxfi/ui/tag';
+import { Skeleton } from '@luxdao/ui/skeleton';
+import { Tag } from '@luxdao/ui/tag';
 import { useRouter } from 'next/router';
 import React from 'react';
 

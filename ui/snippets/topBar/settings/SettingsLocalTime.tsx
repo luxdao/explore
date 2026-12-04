@@ -1,7 +1,7 @@
 import React from 'react';
 
 import { useSettingsContext } from 'lib/contexts/settings';
-import { Switch } from '@luxfi/ui/switch';
+import { Switch } from '@luxdao/ui/switch';
 
 const SettingsLocalTime = () => {
   const settingsContext = useSettingsContext();

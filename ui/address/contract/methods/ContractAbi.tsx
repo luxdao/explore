@@ -5,7 +5,7 @@ import type { SmartContractMethod } from './types';
 
 import { route } from 'nextjs-routes';
 
-import { AccordionRoot } from '@luxfi/ui/accordion';
+import { AccordionRoot } from '@luxdao/ui/accordion';
 import { Link } from 'toolkit/next/link';
 import { apos } from 'toolkit/utils/htmlEntities';
 

@@ -5,10 +5,10 @@ import type { AddressMudTableItem } from 'types/api/address';
 
 import { route } from 'nextjs-routes';
 
-import { Badge } from '@luxfi/ui/badge';
+import { Badge } from '@luxdao/ui/badge';
 import { Link } from 'toolkit/next/link';
-import { Skeleton } from '@luxfi/ui/skeleton';
-import { TableBody, TableCell, TableRoot, TableRow } from '@luxfi/ui/table';
+import { Skeleton } from '@luxdao/ui/skeleton';
+import { TableBody, TableCell, TableRoot, TableRow } from '@luxdao/ui/table';
 import IconSvg from 'ui/shared/IconSvg';
 type Props = {
   item: AddressMudTableItem;

@@ -1,13 +1,13 @@
 import React from 'react';
 
-import type * as visualizer from '@luxfi/visualizer-types';
+import type * as visualizer from '@luxdao/visualizer-types';
 import type { SmartContract } from 'types/api/contract';
 
 import type { ResourceError } from 'lib/api/resources';
 import useApiQuery from 'lib/api/useApiQuery';
 import throwOnAbsentParamError from 'lib/errors/throwOnAbsentParamError';
 import throwOnResourceLoadError from 'lib/errors/throwOnResourceLoadError';
-import { Tooltip } from '@luxfi/ui/tooltip';
+import { Tooltip } from '@luxdao/ui/tooltip';
 import { ContentLoader } from 'toolkit/components/loaders/ContentLoader';
 
 interface Props {

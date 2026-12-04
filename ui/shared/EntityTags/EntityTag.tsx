@@ -6,8 +6,8 @@ import { useMultichainContext } from 'lib/contexts/multichain';
 import { cn } from 'lib/utils/cn';
 import * as mixpanel from 'lib/mixpanel/index';
 import { Link, LinkExternalIcon } from 'toolkit/next/link';
-import { Skeleton } from '@luxfi/ui/skeleton';
-import { Tag } from '@luxfi/ui/tag';
+import { Skeleton } from '@luxdao/ui/skeleton';
+import { Tag } from '@luxdao/ui/tag';
 
 import EntityTagIcon from './EntityTagIcon';
 import EntityTagTooltip from './EntityTagTooltip';

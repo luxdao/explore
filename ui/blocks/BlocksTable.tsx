@@ -1,4 +1,4 @@
-import { TableBody, TableColumnHeader, TableHeaderSticky, TableRoot, TableRow } from '@luxfi/ui/table';
+import { TableBody, TableColumnHeader, TableHeaderSticky, TableRoot, TableRow } from '@luxdao/ui/table';
 import { capitalize } from 'es-toolkit';
 import React from 'react';
 

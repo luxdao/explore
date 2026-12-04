@@ -5,9 +5,9 @@ import type { FormSubmitResult } from './types';
 
 import { route } from 'nextjs-routes';
 
-import { Alert } from '@luxfi/ui/alert';
-import { Button } from '@luxfi/ui/button';
-import { Heading } from '@luxfi/ui/heading';
+import { Alert } from '@luxdao/ui/alert';
+import { Button } from '@luxdao/ui/button';
+import { Heading } from '@luxdao/ui/heading';
 import { Link } from 'toolkit/next/link';
 import { makePrettyLink } from 'toolkit/utils/url';
 

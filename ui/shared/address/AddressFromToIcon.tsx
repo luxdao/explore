@@ -1,4 +1,4 @@
-import { Tooltip } from '@luxfi/ui/tooltip';
+import { Tooltip } from '@luxdao/ui/tooltip';
 import React from 'react';
 
 import { cn } from 'lib/utils/cn';

@@ -1,4 +1,4 @@
-import { Skeleton } from '@luxfi/ui/skeleton';
+import { Skeleton } from '@luxdao/ui/skeleton';
 import React from 'react';
 
 import { Hint } from 'toolkit/components/Hint/Hint';

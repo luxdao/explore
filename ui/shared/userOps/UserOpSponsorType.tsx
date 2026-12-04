@@ -2,7 +2,7 @@ import React from 'react';
 
 import type { UserOpSponsorType as TUserOpSponsorType } from 'types/api/userOps';
 
-import { Badge } from '@luxfi/ui/badge';
+import { Badge } from '@luxdao/ui/badge';
 
 type Props = {
   sponsorType: TUserOpSponsorType;

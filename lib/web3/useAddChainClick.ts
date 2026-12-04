@@ -1,4 +1,4 @@
-import { toaster } from '@luxfi/ui/toaster';
+import { toaster } from '@luxdao/ui/toaster';
 import React from 'react';
 
 import * as mixpanel from 'lib/mixpanel/index';

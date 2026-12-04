@@ -4,7 +4,7 @@ import { useRouter } from 'next/router';
 import React, { createContext, useContext, useEffect, useMemo, useCallback, useState } from 'react';
 import { useSignMessage, useSwitchChain } from 'wagmi';
 
-import type * as rewards from '@luxfi/points-types';
+import type * as rewards from '@luxdao/points-types';
 
 import config from 'configs/app';
 import type { ResourceError } from 'lib/api/resources';
@@ -17,7 +17,7 @@ import getErrorObjPayload from 'lib/errors/getErrorObjPayload';
 import getQueryParamString from 'lib/router/getQueryParamString';
 import removeQueryParam from 'lib/router/removeQueryParam';
 import useAccount from 'lib/web3/useAccount';
-import { toaster } from '@luxfi/ui/toaster';
+import { toaster } from '@luxdao/ui/toaster';
 import { YEAR } from 'toolkit/utils/consts';
 import useProfileQuery from 'ui/snippets/auth/useProfileQuery';
 

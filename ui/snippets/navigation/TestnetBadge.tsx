@@ -1,7 +1,7 @@
 import React from 'react';
 
 import config from 'configs/app';
-import { Image } from '@luxfi/ui/image';
+import { Image } from '@luxdao/ui/image';
 
 interface Props {
   className?: string;

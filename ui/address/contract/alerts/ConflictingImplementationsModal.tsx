@@ -2,8 +2,8 @@ import React from 'react';
 
 import type { SmartContractConflictingImplementation } from 'types/api/contract';
 
-import { Button } from '@luxfi/ui/button';
-import { DialogActionTrigger, DialogBody, DialogContent, DialogHeader, DialogRoot, DialogTrigger } from '@luxfi/ui/dialog';
+import { Button } from '@luxdao/ui/button';
+import { DialogActionTrigger, DialogBody, DialogContent, DialogHeader, DialogRoot, DialogTrigger } from '@luxdao/ui/dialog';
 import { Link } from 'toolkit/next/link';
 import AddressEntity from 'ui/shared/entities/address/AddressEntity';
 

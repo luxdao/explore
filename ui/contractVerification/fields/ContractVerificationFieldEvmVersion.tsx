@@ -5,7 +5,7 @@ import type { SmartContractVerificationConfig } from 'types/client/contract';
 
 import { Link } from 'toolkit/next/link';
 import { FormFieldSelect } from 'toolkit/components/forms/fields/FormFieldSelect';
-import { createListCollection } from '@luxfi/ui/select';
+import { createListCollection } from '@luxdao/ui/select';
 
 import ContractVerificationFormRow from '../ContractVerificationFormRow';
 

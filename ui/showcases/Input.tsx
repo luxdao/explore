@@ -1,8 +1,8 @@
 import React from 'react';
 
-import { Field } from '@luxfi/ui/field';
-import { Input } from '@luxfi/ui/input';
-import { InputGroup } from '@luxfi/ui/input-group';
+import { Field } from '@luxdao/ui/field';
+import { Input } from '@luxdao/ui/input';
+import { InputGroup } from '@luxdao/ui/input-group';
 import { FilterInput } from 'toolkit/components/filters/FilterInput';
 import IconSvg from 'ui/shared/IconSvg';
 

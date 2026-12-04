@@ -1,12 +1,12 @@
 import React from 'react';
 
-import type { CrossChainTx } from '@luxfi/zetachain-cctx-types';
+import type { CrossChainTx } from '@luxdao/zetachain-cctx-types';
 
 import useApiQuery from 'lib/api/useApiQuery';
 import base64ToHex from 'lib/base64ToHex';
 import { HOMEPAGE_STATS } from 'stubs/stats';
-import { CollapsibleDetails } from '@luxfi/ui/collapsible';
-import { Skeleton } from '@luxfi/ui/skeleton';
+import { CollapsibleDetails } from '@luxdao/ui/collapsible';
+import { Skeleton } from '@luxdao/ui/skeleton';
 import { SECOND } from 'toolkit/utils/consts';
 import CopyToClipboard from 'ui/shared/CopyToClipboard';
 import * as DetailedInfo from 'ui/shared/DetailedInfo/DetailedInfo';

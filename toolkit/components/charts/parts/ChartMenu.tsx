@@ -13,9 +13,9 @@ import ScopeIcon from 'icons/scope.svg';
 import ShareIcon from 'icons/share.svg';
 import { useMultichainContext } from 'lib/contexts/multichain';
 
-import { useColorModeValue } from '@luxfi/ui/color-mode';
-import { IconButton } from '@luxfi/ui/icon-button';
-import { MenuContent, MenuItem, MenuRoot, MenuTrigger } from '@luxfi/ui/menu';
+import { useColorModeValue } from '@luxdao/ui/color-mode';
+import { IconButton } from '@luxdao/ui/icon-button';
+import { MenuContent, MenuItem, MenuRoot, MenuTrigger } from '@luxdao/ui/menu';
 import { useDisclosure } from '../../../hooks/useDisclosure';
 import { saveAsCsv } from '../../../utils/file';
 import { getEnvValue } from '../../../../configs/app/utils';

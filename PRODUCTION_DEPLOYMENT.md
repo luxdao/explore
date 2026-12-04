@@ -1,7 +1,7 @@
 # Production Deployment Guide for LUX Explorer
 
 ## Current Status
-- ✅ Docker image built and pushed to `ghcr.io/luxfi/explore:latest`
+- ✅ Docker image built and pushed to `oci.hanzo.ai/luxdao/explore:latest`
 - ✅ GitHub Actions workflow configured and working
 - ❌ Production site (https://explore.lux.network) still showing old UI
 
@@ -15,7 +15,7 @@ ssh <production-server>
 ### 2. Update Docker Image
 ```bash
 # Pull the latest LUX-branded image
-docker pull ghcr.io/luxfi/explore:latest
+docker pull oci.hanzo.ai/luxdao/explore:latest
 
 # Or if using docker-compose
 docker-compose pull frontend
@@ -26,7 +26,7 @@ Ensure the production docker-compose.yml or deployment configuration uses:
 ```yaml
 services:
   frontend:
-    image: ghcr.io/luxfi/explore:latest
+    image: oci.hanzo.ai/luxdao/explore:latest
     environment:
       - NEXT_PUBLIC_API_HOST=api-explore.lux.network
       - NEXT_PUBLIC_API_PROTOCOL=https
@@ -47,7 +47,7 @@ docker run -d --name explore-lux \
   -p 3000:3000 \
   -e NEXT_PUBLIC_API_HOST=api-explore.lux.network \
   -e NEXT_PUBLIC_API_PROTOCOL=https \
-  ghcr.io/luxfi/explore:latest
+  oci.hanzo.ai/luxdao/explore:latest
 ```
 
 ### 5. Verify Deployment

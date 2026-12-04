@@ -1,6 +1,6 @@
 import React from 'react';
 
-import { DialogBody, DialogContent, DialogRoot, DialogHeader } from '@luxfi/ui/dialog';
+import { DialogBody, DialogContent, DialogRoot, DialogHeader } from '@luxdao/ui/dialog';
 
 type Props = {
   isOpen: boolean;

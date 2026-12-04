@@ -43,7 +43,7 @@ overrides:
   '@hanzogui/z-index-stack': 3.0.2
 
 patchedDependencies:
-  '@luxfi/ui@7.4.10':
+  '@luxdao/ui@7.4.10':
     hash: f43665bb531aa18c8bf3aa9a3e57951325289ea0bd5e64bca7920dafa42d29d9
     path: patches/@luxfi__ui@7.4.10.patch
 
@@ -69,31 +69,31 @@ importers:
       '@helia/verified-fetch':
         specifier: 2.6.12
         version: 2.6.12(bufferutil@4.0.9)(react-native@0.84.0(@babel/core@7.28.5)(@react-native/metro-config@0.86.2(@babel/core@7.28.5)(bufferutil@4.0.9)(utf-8-validate@5.0.10))(@types/react@19.2.14)(bufferutil@4.0.9)(react@19.2.4)(utf-8-validate@5.0.10))(utf-8-validate@5.0.10)
-      '@luxfi/bens-types':
+      '@luxdao/bens-types':
         specifier: 1.4.3
         version: 1.4.3
-      '@luxfi/interchain-indexer-types':
+      '@luxdao/interchain-indexer-types':
         specifier: 0.0.10
         version: 0.0.10
-      '@luxfi/multichain-aggregator-types':
+      '@luxdao/multichain-aggregator-types':
         specifier: 2.1.2
         version: 2.1.2
-      '@luxfi/points-types':
+      '@luxdao/points-types':
         specifier: 1.4.2
         version: 1.4.2
-      '@luxfi/stats-types':
+      '@luxdao/stats-types':
         specifier: 2.11.1
         version: 2.11.1
-      '@luxfi/tac-operation-lifecycle-types':
+      '@luxdao/tac-operation-lifecycle-types':
         specifier: 1.1.0
         version: 1.1.0
-      '@luxfi/ui':
+      '@luxdao/ui':
         specifier: 7.4.10
         version: 7.4.10(patch_hash=f43665bb531aa18c8bf3aa9a3e57951325289ea0bd5e64bca7920dafa42d29d9)(e2df6f34ef201e802025afe8f6b09682)
-      '@luxfi/visualizer-types':
+      '@luxdao/visualizer-types':
         specifier: 0.2.0
         version: 0.2.0
-      '@luxfi/zetachain-cctx-types':
+      '@luxdao/zetachain-cctx-types':
         specifier: 1.0.1
         version: 1.0.1
       '@metamask/post-message-stream':
@@ -4020,25 +4020,25 @@ packages:
   '@lit/reactive-element@2.1.1':
     resolution: {integrity: sha512-N+dm5PAYdQ8e6UlywyyrgI2t++wFGXfHx+dSJ1oBrg6FAxUj40jId++EaRm80MKX5JnlH1sBsyZ5h0bcZKemCg==}
 
-  '@luxfi/bens-types@1.4.3':
+  '@luxdao/bens-types@1.4.3':
     resolution: {integrity: sha512-BphVx+hdOJ7gce45Hvo0ecyXDJ4JaH7pjmesiiv1aTqbyAae4EiowZGxfs/xtYThFFBroBw55QvXEUsWgvimcg==}
 
-  '@luxfi/interchain-indexer-types@0.0.10':
+  '@luxdao/interchain-indexer-types@0.0.10':
     resolution: {integrity: sha512-kW5diTYEeiNy82+OhWijqG2kw2eX5fFxuTFlhYiDEdoKTPxTKRTAOsUBkjQOHbUFJFMqisjiIpiSSln/721s2w==}
 
-  '@luxfi/multichain-aggregator-types@2.1.2':
+  '@luxdao/multichain-aggregator-types@2.1.2':
     resolution: {integrity: sha512-NyZHKBnG6OVWCu700CJmA2BPLvyC9RNkLSCI+ItFsXkVAsLXwH5s4PCSzGorL7Yd/qdsw6wgOPGwRjO1Ge5wNA==}
 
-  '@luxfi/points-types@1.4.2':
+  '@luxdao/points-types@1.4.2':
     resolution: {integrity: sha512-R70pya0zCXC3iIyHjExL38Q0JhMNVhXAuIexam692b+Tgq/5snKcWeIABXhQJz8KSEZDTqcx7J+gEp4cHqNiFQ==}
 
-  '@luxfi/stats-types@2.11.1':
+  '@luxdao/stats-types@2.11.1':
     resolution: {integrity: sha512-kF2K7kzJHqj/zfr+97GhG7S9u/kVuCmbaS8ZN2MLIwFaX7DgjofhpUuaUrnJ95un1MgxjphkajvzQMuvgHYDZQ==}
 
-  '@luxfi/tac-operation-lifecycle-types@1.1.0':
+  '@luxdao/tac-operation-lifecycle-types@1.1.0':
     resolution: {integrity: sha512-XdF6Cb+ZSm55lQZxKz1PREFgw9pkkoCmKt4/85pLSt+C6S+eXmC1+icPqwJKRXVifU0ik71NDDwa9erv7CUNvQ==}
 
-  '@luxfi/ui@7.4.10':
+  '@luxdao/ui@7.4.10':
     resolution: {integrity: sha512-CkZt+fqAGaCE2n941S8uIaV/KfmOtAJ6qgMqhhsKzzCUnV4cMDzRXwB0awadO9RzzJ5O45gOwDxiRc8XAShF4A==}
     peerDependencies:
       '@hanzo/gui': ^7.3.0
@@ -4066,10 +4066,10 @@ packages:
       '@hanzogui/web':
         optional: true
 
-  '@luxfi/visualizer-types@0.2.0':
+  '@luxdao/visualizer-types@0.2.0':
     resolution: {integrity: sha512-TI11VmhKNV7D6BVWex7L3SakP25ifVmgJatm4RdvZJv3oBHOT3iUkVxbxJZqeRl14iTe0X1lzb15nQMr1jExsw==}
 
-  '@luxfi/zetachain-cctx-types@1.0.1':
+  '@luxdao/zetachain-cctx-types@1.0.1':
     resolution: {integrity: sha512-C/JPCz2clka3pYjHt/uZqzdw2Iu0pDale+3QOGtGA8jFJBwOziMw8Ycits/gwGGd2s2JZUOUJU3BfsJSJDfSGQ==}
 
   '@mantine/core@8.3.2':
@@ -21134,19 +21134,19 @@ snapshots:
     dependencies:
       '@lit-labs/ssr-dom-shim': 1.4.0
 
-  '@luxfi/bens-types@1.4.3': {}
+  '@luxdao/bens-types@1.4.3': {}
 
-  '@luxfi/interchain-indexer-types@0.0.10': {}
+  '@luxdao/interchain-indexer-types@0.0.10': {}
 
-  '@luxfi/multichain-aggregator-types@2.1.2': {}
+  '@luxdao/multichain-aggregator-types@2.1.2': {}
 
-  '@luxfi/points-types@1.4.2': {}
+  '@luxdao/points-types@1.4.2': {}
 
-  '@luxfi/stats-types@2.11.1': {}
+  '@luxdao/stats-types@2.11.1': {}
 
-  '@luxfi/tac-operation-lifecycle-types@1.1.0': {}
+  '@luxdao/tac-operation-lifecycle-types@1.1.0': {}
 
-  '@luxfi/ui@7.4.10(patch_hash=f43665bb531aa18c8bf3aa9a3e57951325289ea0bd5e64bca7920dafa42d29d9)(e2df6f34ef201e802025afe8f6b09682)':
+  '@luxdao/ui@7.4.10(patch_hash=f43665bb531aa18c8bf3aa9a3e57951325289ea0bd5e64bca7920dafa42d29d9)(e2df6f34ef201e802025afe8f6b09682)':
     dependencies:
       '@hanzo/gui': 7.3.0(expo@57.0.8)(react-dom@19.2.4(react@19.2.4))(react-native-web@0.21.2(react-dom@19.2.4(react@19.2.4))(react@19.2.4))(react-native@0.84.0(@babel/core@7.28.5)(@react-native/metro-config@0.86.2(@babel/core@7.28.5)(bufferutil@4.0.9)(utf-8-validate@5.0.10))(@types/react@19.2.14)(bufferutil@4.0.9)(react@19.2.4)(utf-8-validate@5.0.10))(react@19.2.4)(sf-symbols-typescript@2.2.0)
       '@hanzogui/config': 7.3.0(@emotion/is-prop-valid@1.4.0)(react-dom@19.2.4(react@19.2.4))(react-native-reanimated@4.5.3(react-native-worklets@0.11.3(@babel/core@7.28.5)(@react-native/metro-config@0.86.2(@babel/core@7.28.5)(bufferutil@4.0.9)(utf-8-validate@5.0.10))(react-native@0.84.0(@babel/core@7.28.5)(@react-native/metro-config@0.86.2(@babel/core@7.28.5)(bufferutil@4.0.9)(utf-8-validate@5.0.10))(@types/react@19.2.14)(bufferutil@4.0.9)(react@19.2.4)(utf-8-validate@5.0.10))(react@19.2.4))(react-native@0.84.0(@babel/core@7.28.5)(@react-native/metro-config@0.86.2(@babel/core@7.28.5)(bufferutil@4.0.9)(utf-8-validate@5.0.10))(@types/react@19.2.14)(bufferutil@4.0.9)(react@19.2.4)(utf-8-validate@5.0.10))(react@19.2.4))(react-native@0.84.0(@babel/core@7.28.5)(@react-native/metro-config@0.86.2(@babel/core@7.28.5)(bufferutil@4.0.9)(utf-8-validate@5.0.10))(@types/react@19.2.14)(bufferutil@4.0.9)(react@19.2.4)(utf-8-validate@5.0.10))(react@19.2.4)(sf-symbols-typescript@2.2.0)
@@ -21182,9 +21182,9 @@ snapshots:
       - '@types/react'
       - '@types/react-dom'
 
-  '@luxfi/visualizer-types@0.2.0': {}
+  '@luxdao/visualizer-types@0.2.0': {}
 
-  '@luxfi/zetachain-cctx-types@1.0.1': {}
+  '@luxdao/zetachain-cctx-types@1.0.1': {}
 
   '@mantine/core@8.3.2(@mantine/hooks@8.3.2(react@19.2.4))(@types/react@19.2.14)(react-dom@19.2.4(react@19.2.4))(react@19.2.4)':
     dependencies:

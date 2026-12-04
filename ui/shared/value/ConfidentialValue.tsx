@@ -1,6 +1,6 @@
 import React from 'react';
 
-import { Skeleton } from '@luxfi/ui/skeleton';
+import { Skeleton } from '@luxdao/ui/skeleton';
 
 interface Props {
   loading?: boolean;

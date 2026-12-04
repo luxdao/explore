@@ -1,7 +1,7 @@
 import { useRouter } from 'next/router';
 import React from 'react';
 
-import type * as bens from '@luxfi/bens-types';
+import type * as bens from '@luxdao/bens-types';
 
 import config from 'configs/app';
 import useApiQuery from 'lib/api/useApiQuery';

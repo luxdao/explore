@@ -5,7 +5,7 @@
 # (NETWORK_NAME, OIDC client ID, currency, brand colors) is baked here.
 #
 # Outputs:
-#   ghcr.io/luxfi/explore:v1.0.0
+#   oci.hanzo.ai/luxdao/explore:v1.0.0
 #   ghcr.io/zooai/explore:v1.0.0
 #   ghcr.io/hanzoai/explore:v1.0.0
 #   ghcr.io/parsdao/explore:v1.0.0
@@ -16,7 +16,7 @@
 set -euo pipefail
 
 VERSION="${VERSION:-v1.0.0}"
-BASE_IMAGE="${BASE_IMAGE:-ghcr.io/luxfi/explore:latest}"
+BASE_IMAGE="${BASE_IMAGE:-oci.hanzo.ai/luxdao/explore:latest}"
 
 TMPDIR_BASE="${TMPDIR:-/tmp}/canonical-build-$$"
 mkdir -p "$TMPDIR_BASE"
@@ -27,7 +27,7 @@ trap "rm -rf '$TMPDIR_BASE'" EXIT
 # from ConfigMaps at runtime via Deployment `envFrom`.
 brands() {
   cat <<'EOF'
-lux   ghcr.io/luxfi/explore
+lux   oci.hanzo.ai/luxdao/explore
 zoo   ghcr.io/zooai/explore
 hanzo ghcr.io/hanzoai/explore
 pars  ghcr.io/parsdao/explore
@@ -46,7 +46,7 @@ NEXT_PUBLIC_NETWORK_CURRENCY_SYMBOL=LUX
 NEXT_PUBLIC_NETWORK_ORG_NAME=Lux Industries Inc.
 NEXT_PUBLIC_NETWORK_WEBSITE_URL=https://lux.network
 NEXT_PUBLIC_NETWORK_DESCRIPTION=High-performance blockchain for decentralized applications.
-NEXT_PUBLIC_NETWORK_GITHUB_URL=https://github.com/luxfi
+NEXT_PUBLIC_NETWORK_GITHUB_URL=https://github.com/luxdao
 NEXT_PUBLIC_NETWORK_TWITTER_URL=https://x.com/luxdefi
 NEXT_PUBLIC_NETWORK_DISCORD_URL=https://discord.gg/luxnetwork
 NEXT_PUBLIC_OIDC_SERVER_URL=https://lux.id
@@ -159,7 +159,7 @@ while read -r brand target; do
   # before make_envs_script.sh iterates env. ConfigMap-supplied env vars
   # (NETWORK_ID, IS_TESTNET, *_HOST, RPC_URL) are NOT in .env so they
   # come from process env at runtime, which the iteration also picks up.
-  tmp_image="ghcr.io/luxfi/explore-tmp:${brand}-$$"
+  tmp_image="oci.hanzo.ai/luxdao/explore-tmp:${brand}-$$"
   if ! crane mutate "$BASE_IMAGE" "${env_flags[@]}" -t "$tmp_image" 2>&1 | tail -1; then
     FAIL="${FAIL}${full}: mutate-failed
 "

@@ -5,10 +5,10 @@ This repository contains the frontend for blockchain explorers across the LUX ec
 ## Architecture
 
 Each network has its own GitHub fork of this repository:
-- `luxfi/explore` - LUX Network explorer
-- `luxfi/explore-zoo` - ZOO Network explorer  
-- `luxfi/explore-spc` - SPC Network explorer
-- `luxfi/explore-hanzo` - Hanzo Network explorer
+- `lux.network/explore` - LUX Network explorer
+- `lux.network/explore-zoo` - ZOO Network explorer  
+- `lux.network/explore-spc` - SPC Network explorer
+- `lux.network/explore-hanzo` - Hanzo Network explorer
 
 ## Configuration
 
@@ -53,10 +53,10 @@ The compose file includes Traefik labels for automatic SSL and routing:
 
 ```bash
 # Clone the appropriate fork
-git clone https://github.com/luxfi/explore.git       # For LUX
-git clone https://github.com/luxfi/explore-zoo.git   # For ZOO
-git clone https://github.com/luxfi/explore-spc.git   # For SPC
-git clone https://github.com/luxfi/explore-hanzo.git # For Hanzo
+git clone https://github.com/luxdao/explore.git       # For LUX
+git clone https://github.com/luxdao/explore-zoo.git   # For ZOO
+git clone https://github.com/luxdao/explore-spc.git   # For SPC
+git clone https://github.com/luxdao/explore-hanzo.git # For Hanzo
 
 # Enter directory
 cd explore
@@ -88,7 +88,7 @@ git push origin main
 If you need to build a custom Docker image:
 
 ```bash
-docker build -t luxfi/explorer-frontend:latest .
+docker build -t lux.network/explorer-frontend:latest .
 ```
 
 ## Network-Specific Configuration

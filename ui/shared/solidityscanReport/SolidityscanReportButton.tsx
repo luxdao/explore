@@ -1,10 +1,10 @@
 import React from 'react';
 
 import usePreventFocusAfterModalClosing from 'lib/hooks/usePreventFocusAfterModalClosing';
-import type { ButtonProps } from '@luxfi/ui/button';
-import { Button } from '@luxfi/ui/button';
-import { PopoverTrigger } from '@luxfi/ui/popover';
-import { Tooltip } from '@luxfi/ui/tooltip';
+import type { ButtonProps } from '@luxdao/ui/button';
+import { Button } from '@luxdao/ui/button';
+import { PopoverTrigger } from '@luxdao/ui/popover';
+import { Tooltip } from '@luxdao/ui/tooltip';
 import IconSvg from 'ui/shared/IconSvg';
 
 import useScoreLevelAndColor from './useScoreLevelAndColor';

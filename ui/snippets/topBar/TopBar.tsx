@@ -1,4 +1,4 @@
-import { MenuContent, MenuItem, MenuRoot, MenuTrigger } from '@luxfi/ui/menu';
+import { MenuContent, MenuItem, MenuRoot, MenuTrigger } from '@luxdao/ui/menu';
 import { useRouter } from 'next/router';
 import React from 'react';
 

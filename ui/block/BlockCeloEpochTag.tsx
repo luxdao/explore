@@ -3,8 +3,8 @@ import React from 'react';
 import { route } from 'nextjs-routes';
 
 import { Link } from 'toolkit/next/link';
-import { Tag } from '@luxfi/ui/tag';
-import { Tooltip } from '@luxfi/ui/tooltip';
+import { Tag } from '@luxdao/ui/tag';
+import { Tooltip } from '@luxdao/ui/tooltip';
 
 import type { BlockQuery } from './useBlockQuery';
 

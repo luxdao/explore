@@ -5,7 +5,7 @@ import type { OptimisticL2WithdrawalClaimInfo } from 'types/api/optimisticL2';
 
 import config from 'configs/app';
 import { parentChain } from 'lib/web3/chains';
-import { Button } from '@luxfi/ui/button';
+import { Button } from '@luxdao/ui/button';
 import { Link } from 'toolkit/next/link';
 import { useDisclosure } from 'toolkit/hooks/useDisclosure';
 

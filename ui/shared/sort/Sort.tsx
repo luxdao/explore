@@ -2,9 +2,9 @@ import React from 'react';
 
 import useIsInitialLoading from 'lib/hooks/useIsInitialLoading';
 import useIsMobile from 'lib/hooks/useIsMobile';
-import { IconButton } from '@luxfi/ui/icon-button';
-import type { SelectRootProps } from '@luxfi/ui/select';
-import { SelectContent, SelectItem, SelectRoot, SelectControl, SelectValueText } from '@luxfi/ui/select';
+import { IconButton } from '@luxdao/ui/icon-button';
+import type { SelectRootProps } from '@luxdao/ui/select';
+import { SelectContent, SelectItem, SelectRoot, SelectControl, SelectValueText } from '@luxdao/ui/select';
 import IconSvg from 'ui/shared/IconSvg';
 
 export interface Props extends SelectRootProps {

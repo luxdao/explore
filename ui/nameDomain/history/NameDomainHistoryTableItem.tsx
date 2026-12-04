@@ -1,12 +1,12 @@
 import React from 'react';
 
-import type * as bens from '@luxfi/bens-types';
+import type * as bens from '@luxdao/bens-types';
 
 import { route } from 'nextjs-routes';
 
 import config from 'configs/app';
-import { Badge } from '@luxfi/ui/badge';
-import { TableCell, TableRow } from '@luxfi/ui/table';
+import { Badge } from '@luxdao/ui/badge';
+import { TableCell, TableRow } from '@luxdao/ui/table';
 import { stripTrailingSlash } from 'toolkit/utils/url';
 import AddressEntity from 'ui/shared/entities/address/AddressEntity';
 import TxEntity from 'ui/shared/entities/tx/TxEntity';

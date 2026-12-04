@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Build all per-brand × per-env Blockscout overlay images and push to the
-# brand-owning GHCR namespace. Lux → ghcr.io/luxfi/, Zoo → ghcr.io/zooai/,
+# brand-owning GHCR namespace. Lux → oci.hanzo.ai/luxdao/, Zoo → ghcr.io/zooai/,
 # Hanzo → ghcr.io/hanzoai/, Pars → ghcr.io/parsdao/. Per ~/.claude/CLAUDE.md:
 # brand images live in the brand's org, never mixed across orgs.
 #
@@ -19,8 +19,8 @@ VERSION="${VERSION:-v1.0.0}"
 
 tuples() {
   cat <<'EOF'
-lux mainnet ghcr.io/luxfi/explore-mainnet
-lux testnet ghcr.io/luxfi/explore-testnet
+lux mainnet oci.hanzo.ai/luxdao/explore-mainnet
+lux testnet oci.hanzo.ai/luxdao/explore-testnet
 zoo mainnet ghcr.io/zooai/explore-mainnet
 zoo testnet ghcr.io/zooai/explore-testnet
 hanzo mainnet ghcr.io/hanzoai/explore-mainnet
@@ -47,7 +47,7 @@ APP_HOST=explore.lux.network
 NETWORK_ORG_NAME=Lux Industries Inc.
 NETWORK_WEBSITE_URL=https://lux.network
 NETWORK_DESCRIPTION=High-performance blockchain for decentralized applications.
-NETWORK_GITHUB_URL=https://github.com/luxfi
+NETWORK_GITHUB_URL=https://github.com/luxdao
 NETWORK_TWITTER_URL=https://x.com/luxdefi
 NETWORK_DISCORD_URL=https://discord.gg/luxnetwork
 OIDC_SERVER_URL=https://lux.id
@@ -67,7 +67,7 @@ APP_HOST=explorer.lux-test.network
 NETWORK_ORG_NAME=Lux Industries Inc.
 NETWORK_WEBSITE_URL=https://lux.network
 NETWORK_DESCRIPTION=Lux Testnet — staging for the Lux Network.
-NETWORK_GITHUB_URL=https://github.com/luxfi
+NETWORK_GITHUB_URL=https://github.com/luxdao
 NETWORK_TWITTER_URL=https://x.com/luxdefi
 NETWORK_DISCORD_URL=https://discord.gg/luxnetwork
 OIDC_SERVER_URL=https://lux.id

@@ -4,9 +4,9 @@ import { useFormContext } from 'react-hook-form';
 import type { FormFields } from '../types';
 import type { SmartContractVerificationConfig } from 'types/client/contract';
 
-import { Checkbox } from '@luxfi/ui/checkbox';
+import { Checkbox } from '@luxdao/ui/checkbox';
 import { FormFieldSelectAsync } from 'toolkit/components/forms/fields/FormFieldSelectAsync';
-import { createListCollection } from '@luxfi/ui/select';
+import { createListCollection } from '@luxdao/ui/select';
 
 import ContractVerificationFormRow from '../ContractVerificationFormRow';
 

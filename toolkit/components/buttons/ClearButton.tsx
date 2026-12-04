@@ -1,5 +1,5 @@
-import type { CloseButtonProps } from '@luxfi/ui/close-button';
-import { CloseButton } from '@luxfi/ui/close-button';
+import type { CloseButtonProps } from '@luxdao/ui/close-button';
+import { CloseButton } from '@luxdao/ui/close-button';
 import React from 'react';
 
 import { cn } from 'lib/utils/cn';

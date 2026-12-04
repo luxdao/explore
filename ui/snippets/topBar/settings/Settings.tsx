@@ -1,9 +1,9 @@
 import React from 'react';
 
-import { Separator } from '@luxfi/ui/separator';
-import { IconButton } from '@luxfi/ui/icon-button';
-import { PopoverBody, PopoverContent, PopoverRoot, PopoverTrigger } from '@luxfi/ui/popover';
-import { Tooltip } from '@luxfi/ui/tooltip';
+import { Separator } from '@luxdao/ui/separator';
+import { IconButton } from '@luxdao/ui/icon-button';
+import { PopoverBody, PopoverContent, PopoverRoot, PopoverTrigger } from '@luxdao/ui/popover';
+import { Tooltip } from '@luxdao/ui/tooltip';
 import { useDisclosure } from 'toolkit/hooks/useDisclosure';
 import IconSvg from 'ui/shared/IconSvg';
 

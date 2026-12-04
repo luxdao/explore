@@ -1,4 +1,4 @@
-import { toaster } from '@luxfi/ui/toaster';
+import { toaster } from '@luxdao/ui/toaster';
 import { useQueryClient } from '@tanstack/react-query';
 import { useRouter } from 'next/router';
 import React from 'react';

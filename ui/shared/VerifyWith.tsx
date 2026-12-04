@@ -1,8 +1,8 @@
 import React from 'react';
 
-import { Button } from '@luxfi/ui/button';
-import { PopoverBody, PopoverContent, PopoverRoot, PopoverTrigger } from '@luxfi/ui/popover';
-import { Tooltip } from '@luxfi/ui/tooltip';
+import { Button } from '@luxdao/ui/button';
+import { PopoverBody, PopoverContent, PopoverRoot, PopoverTrigger } from '@luxdao/ui/popover';
+import { Tooltip } from '@luxdao/ui/tooltip';
 import { useDisclosure } from 'toolkit/hooks/useDisclosure';
 import IconSvg from 'ui/shared/IconSvg';
 

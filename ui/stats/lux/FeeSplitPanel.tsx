@@ -10,7 +10,7 @@
 // a zero, and a panel of zeros explaining why it is empty costs a reader the
 // top of the page and tells them nothing they came for.
 
-import { Heading } from '@luxfi/ui/heading';
+import { Heading } from '@luxdao/ui/heading';
 import React from 'react';
 
 import { useFeeSplit, burnedWei, toCoinSeries, FEE_REWARD_VAULT } from 'lib/api/cchain';

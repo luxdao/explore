@@ -1,6 +1,6 @@
 import React from 'react';
 
-import { CollapsibleList } from '@luxfi/ui/collapsible';
+import { CollapsibleList } from '@luxdao/ui/collapsible';
 import * as DetailedInfo from 'ui/shared/DetailedInfo/DetailedInfo';
 import AddressEntity from 'ui/shared/entities/address/AddressEntity';
 

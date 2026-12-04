@@ -1,6 +1,6 @@
 import React from 'react';
 
-import { Image } from '@luxfi/ui/image';
+import { Image } from '@luxdao/ui/image';
 
 interface Props {
   src: string;

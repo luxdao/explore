@@ -1,8 +1,8 @@
 import React from 'react';
 
 import config from 'configs/app';
-import { Button } from '@luxfi/ui/button';
-import { Checkbox, CheckboxGroup } from '@luxfi/ui/checkbox';
+import { Button } from '@luxdao/ui/button';
+import { Checkbox, CheckboxGroup } from '@luxdao/ui/checkbox';
 
 const feature = config.features.bridgedTokens;
 

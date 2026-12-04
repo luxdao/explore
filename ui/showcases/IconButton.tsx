@@ -1,8 +1,8 @@
 import React from 'react';
 
-import { Checkbox } from '@luxfi/ui/checkbox';
-import { IconButton } from '@luxfi/ui/icon-button';
-import { PopoverBody, PopoverContent, PopoverTrigger, PopoverRoot } from '@luxfi/ui/popover';
+import { Checkbox } from '@luxdao/ui/checkbox';
+import { IconButton } from '@luxdao/ui/icon-button';
+import { PopoverBody, PopoverContent, PopoverTrigger, PopoverRoot } from '@luxdao/ui/popover';
 import IconSvg from 'ui/shared/IconSvg';
 
 import { Section, Container, SectionHeader, SamplesStack, Sample } from './parts';

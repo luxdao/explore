@@ -14,11 +14,11 @@ import {
   getGridRows,
   hasMoreClusters,
 } from 'lib/clusters/clustersUtils';
-import { Button } from '@luxfi/ui/button';
+import { Button } from '@luxdao/ui/button';
 import { Link } from 'toolkit/next/link';
-import { PopoverBody, PopoverContent, PopoverRoot, PopoverTrigger } from '@luxfi/ui/popover';
-import { Skeleton } from '@luxfi/ui/skeleton';
-import { Tooltip } from '@luxfi/ui/tooltip';
+import { PopoverBody, PopoverContent, PopoverRoot, PopoverTrigger } from '@luxdao/ui/popover';
+import { Skeleton } from '@luxdao/ui/skeleton';
+import { Tooltip } from '@luxdao/ui/tooltip';
 import { useDisclosure } from 'toolkit/hooks/useDisclosure';
 import ClustersEntity from 'ui/shared/entities/clusters/ClustersEntity';
 import IconSvg from 'ui/shared/IconSvg';

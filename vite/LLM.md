@@ -104,8 +104,8 @@ the production Next.js app:
 5. Configure CSP for the SPA — current Next.js CSP in `nextjs/csp/` must port
 6. Replace `/api/pchain` — enable gateway CORS OR ship a sidecar proxy
 7. Decide favicon/sitemap generation strategy (build-time vs init-container)
-8. `universe/` K8s manifests must switch image from `@luxfi/explore` (Next)
-   to `@luxfi/explore-vite` (SPA) once parity is reached
+8. `universe/` K8s manifests must switch image from `@luxdao/explore` (Next)
+   to `@luxdao/explore-vite` (SPA) once parity is reached
 9. Preserve `NEXT_PUBLIC_*` env names for a release cycle to avoid breaking
    operator deployments — map them inside `vite/src/env.ts` (already done)
 

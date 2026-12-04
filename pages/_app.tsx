@@ -1,6 +1,6 @@
 import { animations } from '@hanzogui/config/v5-css';
 import { createGui, GuiProvider } from '@hanzogui/core';
-import { Toaster } from '@luxfi/ui/toaster';
+import { Toaster } from '@luxdao/ui/toaster';
 import { QueryClientProvider } from '@tanstack/react-query';
 import type { AppProps } from 'next/app';
 import dynamic from 'next/dynamic';
@@ -8,7 +8,7 @@ import React from 'react';
 
 // Initialize @hanzogui once at module scope. Runs on both server and client.
 //
-// Three things have to line up before any @hanzogui-derived @luxfi/ui
+// Three things have to line up before any @hanzogui-derived @luxdao/ui
 // component renders, or we get cascading throws:
 //
 //   1. createGui must run before getConfig() is called (used inside
@@ -25,13 +25,13 @@ import React from 'react';
 //      enough — it sets the config, but the theme-state Provider
 //      tree has to exist as well.
 //   4. `animations` must be set. @hanzogui ships v5 WITHOUT a driver, and
-//      `@luxfi/ui`'s own config (src/lux.config.ts) has carried this key
+//      `@luxdao/ui`'s own config (src/lux.config.ts) has carried this key
 //      since the day it was written — this config predates it and did not.
 //      gui's Sheet reads `useAnimatedNumber` straight off the driver and
 //      calls `.setValue()` on the result, so with no driver the home
 //      page threw
 //        TypeError: Cannot read properties of undefined (reading 'setValue')
-//      out of SheetImplementationCustom. Every @luxfi/ui Drawer here — the
+//      out of SheetImplementationCustom. Every @luxdao/ui Drawer here — the
 //      burger menu, mobile search, the wallet and profile sheets — mounts
 //      ONLY below the mobile breakpoint, so desktop and tablet were clean
 //      and every phone visitor got "Oops! Something went wrong" instead of

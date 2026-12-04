@@ -1,7 +1,7 @@
 import React from 'react';
 
-import { Alert } from '@luxfi/ui/alert';
-import { Button } from '@luxfi/ui/button';
+import { Alert } from '@luxdao/ui/alert';
+import { Button } from '@luxdao/ui/button';
 
 interface Props {
   onShowListClick: () => void;

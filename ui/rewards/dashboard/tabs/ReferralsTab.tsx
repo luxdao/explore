@@ -1,5 +1,5 @@
 import { useRewardsContext } from 'lib/contexts/rewards';
-import { Skeleton } from '@luxfi/ui/skeleton';
+import { Skeleton } from '@luxdao/ui/skeleton';
 
 import RewardsReadOnlyInputWithCopy from '../../RewardsReadOnlyInputWithCopy';
 import RewardsDashboardCard from '../RewardsDashboardCard';

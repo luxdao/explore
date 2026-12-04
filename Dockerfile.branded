@@ -1,14 +1,14 @@
 # Per-brand × per-env Blockscout overlay image.
 #
 # All NEXT_PUBLIC_* env vars are passed in as build-args; the image is a
-# thin overlay of `ghcr.io/luxfi/explore:latest` that bakes those args
+# thin overlay of `oci.hanzo.ai/luxdao/explore:latest` that bakes those args
 # into ENV so Blockscout's entrypoint emits the correct envs.js at boot.
 #
 # The Kaniko build pod assembles one image per (brand, env) tuple by
 # passing the right --build-arg set. Authoritative tuples live in
 # deploy/scripts/branded_build.sh.
 
-FROM ghcr.io/luxfi/explore:latest
+FROM oci.hanzo.ai/luxdao/explore:latest
 
 ARG BRAND
 ARG NETWORK_NAME

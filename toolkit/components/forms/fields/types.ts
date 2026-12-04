@@ -1,10 +1,10 @@
 import type React from 'react';
 import type { ControllerRenderProps, FieldPathValue, FieldValues, Path, RegisterOptions } from 'react-hook-form';
 
-import type { FieldProps } from '@luxfi/ui/field';
-import type { InputProps } from '@luxfi/ui/input';
-import type { InputGroupProps } from '@luxfi/ui/input-group';
-import type { TextareaProps } from '@luxfi/ui/textarea';
+import type { FieldProps } from '@luxdao/ui/field';
+import type { InputProps } from '@luxdao/ui/input';
+import type { InputGroupProps } from '@luxdao/ui/input-group';
+import type { TextareaProps } from '@luxdao/ui/textarea';
 
 export interface FormFieldPropsBase<
   FormFields extends FieldValues,

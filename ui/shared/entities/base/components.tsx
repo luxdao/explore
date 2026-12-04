@@ -3,12 +3,12 @@ import React from 'react';
 import type { ExternalChain } from 'types/externalChains';
 
 import { cn } from 'lib/utils/cn';
-import type { ImageProps } from '@luxfi/ui/image';
-import { Image } from '@luxfi/ui/image';
+import type { ImageProps } from '@luxdao/ui/image';
+import { Image } from '@luxdao/ui/image';
 import type { LinkProps } from 'toolkit/next/link';
 import { Link as LinkToolkit } from 'toolkit/next/link';
-import { Skeleton } from '@luxfi/ui/skeleton';
-import { Tooltip } from '@luxfi/ui/tooltip';
+import { Skeleton } from '@luxdao/ui/skeleton';
+import { Tooltip } from '@luxdao/ui/tooltip';
 import { TruncatedText } from 'toolkit/components/truncation/TruncatedText';
 import type { Props as CopyToClipboardProps } from 'ui/shared/CopyToClipboard';
 import CopyToClipboard from 'ui/shared/CopyToClipboard';

@@ -1,5 +1,5 @@
 {
-  "name": "@luxfi/multichain-config-generator",
+  "name": "@luxdao/multichain-config-generator",
   "version": "1.0.0",
   "private": true,
   "type": "module",

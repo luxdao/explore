@@ -1,6 +1,6 @@
-import { Image } from '@luxfi/ui/image';
-import { Skeleton } from '@luxfi/ui/skeleton';
-import { Tag } from '@luxfi/ui/tag';
+import { Image } from '@luxdao/ui/image';
+import { Skeleton } from '@luxdao/ui/skeleton';
+import { Tag } from '@luxdao/ui/tag';
 import React from 'react';
 import xss from 'xss';
 

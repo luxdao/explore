@@ -1,8 +1,8 @@
 import React from 'react';
 
-import { MessageStatus } from '@luxfi/interchain-indexer-types';
+import { MessageStatus } from '@luxdao/interchain-indexer-types';
 
-import type { BadgeProps } from '@luxfi/ui/badge';
+import type { BadgeProps } from '@luxdao/ui/badge';
 
 import StatusTag, { type Props as StatusTagProps } from './StatusTag';
 

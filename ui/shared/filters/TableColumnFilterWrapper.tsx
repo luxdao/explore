@@ -1,7 +1,7 @@
 import React from 'react';
 
-import { Button } from '@luxfi/ui/button';
-import { PopoverBody, PopoverContent, PopoverRoot, PopoverTrigger } from '@luxfi/ui/popover';
+import { Button } from '@luxdao/ui/button';
+import { PopoverBody, PopoverContent, PopoverRoot, PopoverTrigger } from '@luxdao/ui/popover';
 import IconSvg from 'ui/shared/IconSvg';
 
 interface Props {

@@ -1,7 +1,7 @@
-import { Skeleton } from '@luxfi/ui/skeleton';
+import { Skeleton } from '@luxdao/ui/skeleton';
 import React from 'react';
 
-import type * as multichain from '@luxfi/multichain-aggregator-types';
+import type * as multichain from '@luxdao/multichain-aggregator-types';
 import type { ClusterChainConfig } from 'types/multichain';
 
 import { TruncatedText } from 'toolkit/components/truncation/TruncatedText';

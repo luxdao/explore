@@ -2,9 +2,9 @@ import React from 'react';
 
 import type { SmartContractCreationStatus } from 'types/api/contract';
 
-import type { BadgeProps } from '@luxfi/ui/badge';
-import { Badge } from '@luxfi/ui/badge';
-import { Tooltip } from '@luxfi/ui/tooltip';
+import type { BadgeProps } from '@luxdao/ui/badge';
+import { Badge } from '@luxdao/ui/badge';
+import { Tooltip } from '@luxdao/ui/tooltip';
 
 import StatusTag from './StatusTag';
 

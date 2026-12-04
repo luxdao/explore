@@ -2,7 +2,7 @@ import React from 'react';
 
 import type { WatchlistAddress } from 'types/api/account';
 
-import { TableBody, TableColumnHeader, TableHeaderSticky, TableRoot, TableRow } from '@luxfi/ui/table';
+import { TableBody, TableColumnHeader, TableHeaderSticky, TableRoot, TableRow } from '@luxdao/ui/table';
 
 import WatchlistTableItem from './WatchListTableItem';
 

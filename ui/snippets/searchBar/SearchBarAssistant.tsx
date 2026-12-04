@@ -1,6 +1,6 @@
-import { Button } from '@luxfi/ui/button';
-import { DialogBody, DialogContent, DialogHeader, DialogRoot } from '@luxfi/ui/dialog';
-import { Input } from '@luxfi/ui/input';
+import { Button } from '@luxdao/ui/button';
+import { DialogBody, DialogContent, DialogHeader, DialogRoot } from '@luxdao/ui/dialog';
+import { Input } from '@luxdao/ui/input';
 import React from 'react';
 
 import config from 'configs/app';

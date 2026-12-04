@@ -1,4 +1,4 @@
-import { DialogBody, DialogContent, DialogHeader, DialogRoot } from '@luxfi/ui/dialog';
+import { DialogBody, DialogContent, DialogHeader, DialogRoot } from '@luxdao/ui/dialog';
 import dynamic from 'next/dynamic';
 import React from 'react';
 

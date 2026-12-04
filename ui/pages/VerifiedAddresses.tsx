@@ -1,4 +1,4 @@
-import { Button } from '@luxfi/ui/button';
+import { Button } from '@luxdao/ui/button';
 import { useQueryClient } from '@tanstack/react-query';
 import { useRouter } from 'next/router';
 import React from 'react';

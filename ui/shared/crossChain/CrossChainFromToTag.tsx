@@ -1,7 +1,7 @@
 import React from 'react';
 
 import { cn } from 'lib/utils/cn';
-import { Badge } from '@luxfi/ui/badge';
+import { Badge } from '@luxdao/ui/badge';
 
 interface Props {
   type: 'in' | 'out';

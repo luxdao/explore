@@ -1,11 +1,11 @@
 import React from 'react';
 
 import config from 'configs/app';
-import { Button } from '@luxfi/ui/button';
-import { Image } from '@luxfi/ui/image';
+import { Button } from '@luxdao/ui/button';
+import { Image } from '@luxdao/ui/image';
 import { Link } from 'toolkit/next/link';
-import { PopoverRoot, PopoverTrigger, PopoverContent, PopoverBody } from '@luxfi/ui/popover';
-import { Skeleton } from '@luxfi/ui/skeleton';
+import { PopoverRoot, PopoverTrigger, PopoverContent, PopoverBody } from '@luxdao/ui/popover';
+import { Skeleton } from '@luxdao/ui/skeleton';
 import { useDisclosure } from 'toolkit/hooks/useDisclosure';
 import IconSvg from 'ui/shared/IconSvg';
 

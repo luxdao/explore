@@ -1,10 +1,10 @@
 import React from 'react';
 
 import { cn } from 'lib/utils/cn';
-import { Button } from '@luxfi/ui/button';
-import { IconButton } from '@luxfi/ui/icon-button';
-import { Input } from '@luxfi/ui/input';
-import { PopoverBody, PopoverContent, PopoverRoot, PopoverTrigger } from '@luxfi/ui/popover';
+import { Button } from '@luxdao/ui/button';
+import { IconButton } from '@luxdao/ui/icon-button';
+import { Input } from '@luxdao/ui/input';
+import { PopoverBody, PopoverContent, PopoverRoot, PopoverTrigger } from '@luxdao/ui/popover';
 import { useDisclosure } from 'toolkit/hooks/useDisclosure';
 import { times } from 'toolkit/utils/htmlEntities';
 import IconSvg from 'ui/shared/IconSvg';

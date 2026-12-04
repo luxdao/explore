@@ -1,6 +1,6 @@
 import React, { useEffect } from 'react';
 
-import { Resolution } from '@luxfi/stats-types';
+import { Resolution } from '@luxdao/stats-types';
 import type { StatsIntervalIds } from 'types/client/stats';
 
 import { route, type Route } from 'nextjs-routes';

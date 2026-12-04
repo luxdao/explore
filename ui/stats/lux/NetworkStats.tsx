@@ -1,7 +1,7 @@
 // Network-level stats: validators, chains, stake, uptime.
 // Displayed above the standard Explorer chain stats on the stats page.
 
-import { Skeleton } from '@luxfi/ui/skeleton';
+import { Skeleton } from '@luxdao/ui/skeleton';
 import React from 'react';
 
 import { getPChain, isPrimaryNetworkExplorer } from 'configs/app/chainRegistry';

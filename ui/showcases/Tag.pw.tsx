@@ -1,7 +1,7 @@
 import React from 'react';
 
 import { test, expect } from 'playwright/lib';
-import { TabsRoot } from '@luxfi/ui/tabs';
+import { TabsRoot } from '@luxdao/ui/tabs';
 
 import Tag from './Tag';
 

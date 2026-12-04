@@ -1,5 +1,5 @@
-import { Skeleton } from '@luxfi/ui/skeleton';
-import { Tooltip } from '@luxfi/ui/tooltip';
+import { Skeleton } from '@luxdao/ui/skeleton';
+import { Tooltip } from '@luxdao/ui/tooltip';
 import React from 'react';
 
 import type { TokenInfo } from 'types/api/token';

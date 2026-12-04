@@ -1,10 +1,10 @@
 import React from 'react';
 
-import { CoinType } from '@luxfi/zetachain-cctx-types';
+import { CoinType } from '@luxdao/zetachain-cctx-types';
 
 import config from 'configs/app';
 import { cn } from 'lib/utils/cn';
-import { Skeleton } from '@luxfi/ui/skeleton';
+import { Skeleton } from '@luxdao/ui/skeleton';
 import calculateUsdValue from 'ui/shared/value/calculateUsdValue';
 
 type Props = {

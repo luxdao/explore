@@ -1,4 +1,4 @@
-import { Separator } from '@luxfi/ui/separator';
+import { Separator } from '@luxdao/ui/separator';
 import React from 'react';
 
 import config from 'configs/app';

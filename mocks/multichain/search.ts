@@ -1,4 +1,4 @@
-import type * as multichain from '@luxfi/multichain-aggregator-types';
+import type * as multichain from '@luxdao/multichain-aggregator-types';
 
 import { chainA } from './chains';
 

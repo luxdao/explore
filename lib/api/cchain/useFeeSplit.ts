@@ -1,6 +1,6 @@
 // The transaction-fee 50/50 split, read straight from the chain — one balance.
 //
-// luxfi/evm core/fee_split.go `creditTxFee`, while the split is active, credits
+// lux.network/evm core/fee_split.go `creditTxFee`, while the split is active, credits
 // rewardShare = floor(fee/2) to extras.FeeRewardVault and leaves
 // burnShare = fee - rewardShare credited to NO account. Uncredited means the wei
 // is in no account at all, so the sum of all balances — the supply — falls. That
@@ -301,7 +301,7 @@ const RPC_BATCH = [
   { jsonrpc: '2.0', id: ID_VAULT, method: 'eth_getBalance', params: [ FEE_REWARD_VAULT, 'latest' ] },
   { jsonrpc: '2.0', id: ID_COINBASE, method: 'eth_getBalance', params: [ FEE_COINBASE, 'latest' ] },
   { jsonrpc: '2.0', id: ID_HEAD, method: 'eth_getBlockByNumber', params: [ 'latest', false ] },
-  // luxfi/evm extension. A node that does not serve it answers "method not
+  // lux.network/evm extension. A node that does not serve it answers "method not
   // found", which is the honest 'unknown' state rather than a failure.
   { jsonrpc: '2.0', id: ID_CHAIN_CONFIG, method: 'eth_getChainConfig', params: [] },
 ];

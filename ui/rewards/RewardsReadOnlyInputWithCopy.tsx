@@ -1,10 +1,10 @@
 import React from 'react';
 
 import { cn } from 'lib/utils/cn';
-import { Field } from '@luxfi/ui/field';
-import { Input } from '@luxfi/ui/input';
-import { InputGroup } from '@luxfi/ui/input-group';
-import { Skeleton } from '@luxfi/ui/skeleton';
+import { Field } from '@luxdao/ui/field';
+import { Input } from '@luxdao/ui/input';
+import { InputGroup } from '@luxdao/ui/input-group';
+import { Skeleton } from '@luxdao/ui/skeleton';
 import CopyToClipboard from 'ui/shared/CopyToClipboard';
 
 type Props = {

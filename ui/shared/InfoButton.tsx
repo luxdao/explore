@@ -1,9 +1,9 @@
 import React from 'react';
 
 import useIsMobile from 'lib/hooks/useIsMobile';
-import { Button } from '@luxfi/ui/button';
-import { DialogRoot, DialogContent, DialogTrigger, DialogHeader } from '@luxfi/ui/dialog';
-import { PopoverBody, PopoverContent, PopoverRoot, PopoverTrigger } from '@luxfi/ui/popover';
+import { Button } from '@luxdao/ui/button';
+import { DialogRoot, DialogContent, DialogTrigger, DialogHeader } from '@luxdao/ui/dialog';
+import { PopoverBody, PopoverContent, PopoverRoot, PopoverTrigger } from '@luxdao/ui/popover';
 import IconSvg from 'ui/shared/IconSvg';
 
 interface Props {

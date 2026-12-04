@@ -13,9 +13,9 @@ import getErrorMessage from 'lib/errors/getErrorMessage';
 import getErrorObjPayload from 'lib/errors/getErrorObjPayload';
 import getErrorProp from 'lib/errors/getErrorProp';
 import useWallet from 'lib/web3/useWallet';
-import { Button } from '@luxfi/ui/button';
-import { Skeleton } from '@luxfi/ui/skeleton';
-import { toaster } from '@luxfi/ui/toaster';
+import { Button } from '@luxdao/ui/button';
+import { Skeleton } from '@luxdao/ui/skeleton';
+import { toaster } from '@luxdao/ui/toaster';
 
 import ArbitrumL2TxnWithdrawalsClaimTx from './ArbitrumL2TxnWithdrawalsClaimTx';
 

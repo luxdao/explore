@@ -1,7 +1,7 @@
 import React from 'react';
 
-import { Field } from '@luxfi/ui/field';
-import { Textarea } from '@luxfi/ui/textarea';
+import { Field } from '@luxdao/ui/field';
+import { Textarea } from '@luxdao/ui/textarea';
 
 import { Section, Container, SectionHeader, SamplesStack, Sample } from './parts';
 import { TEXT } from './utils';

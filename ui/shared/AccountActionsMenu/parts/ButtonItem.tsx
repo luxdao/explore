@@ -1,7 +1,7 @@
 import React from 'react';
 
-import { IconButton } from '@luxfi/ui/icon-button';
-import { Tooltip } from '@luxfi/ui/tooltip';
+import { IconButton } from '@luxdao/ui/icon-button';
+import { Tooltip } from '@luxdao/ui/tooltip';
 import type { IconName } from 'ui/shared/IconSvg';
 import IconSvg from 'ui/shared/IconSvg';
 

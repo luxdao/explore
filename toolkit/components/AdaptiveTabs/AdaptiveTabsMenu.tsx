@@ -4,10 +4,10 @@ import type { TabItem } from './types';
 
 import DotsIcon from 'icons/dots.svg';
 
-import { IconButton } from '@luxfi/ui/icon-button';
-import type { IconButtonProps } from '@luxfi/ui/icon-button';
-import { PopoverBody, PopoverCloseTriggerWrapper, PopoverContent, PopoverRoot, PopoverTrigger } from '@luxfi/ui/popover';
-import { TabsCounter, TabsTrigger } from '@luxfi/ui/tabs';
+import { IconButton } from '@luxdao/ui/icon-button';
+import type { IconButtonProps } from '@luxdao/ui/icon-button';
+import { PopoverBody, PopoverCloseTriggerWrapper, PopoverContent, PopoverRoot, PopoverTrigger } from '@luxdao/ui/popover';
+import { TabsCounter, TabsTrigger } from '@luxdao/ui/tabs';
 import { getTabValue } from './utils';
 
 interface Props extends IconButtonProps {

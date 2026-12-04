@@ -5,10 +5,10 @@ import { NumericFormat } from 'react-number-format';
 import type { ContractAbiItemInput } from '../types';
 
 import { cn } from 'lib/utils/cn';
-import { Button } from '@luxfi/ui/button';
-import { Field } from '@luxfi/ui/field';
-import { Input } from '@luxfi/ui/input';
-import { InputGroup } from '@luxfi/ui/input-group';
+import { Button } from '@luxdao/ui/button';
+import { Field } from '@luxdao/ui/field';
+import { Input } from '@luxdao/ui/input';
+import { InputGroup } from '@luxdao/ui/input-group';
 import { ClearButton } from 'toolkit/components/buttons/ClearButton';
 import { HOUR, SECOND } from 'toolkit/utils/consts';
 

@@ -1,6 +1,6 @@
 import React from 'react';
 
-import { Alert } from '@luxfi/ui/alert';
+import { Alert } from '@luxdao/ui/alert';
 
 const TxPendingAlert = () => {
   return (

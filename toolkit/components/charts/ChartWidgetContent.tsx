@@ -2,8 +2,8 @@ import React from 'react';
 
 import type { AxesConfigFn, Resolution, TimeChartData } from './types';
 
-import { Link } from '@luxfi/ui/link';
-import { Skeleton } from '@luxfi/ui/skeleton';
+import { Link } from '@luxdao/ui/link';
+import { Skeleton } from '@luxdao/ui/skeleton';
 import { apos } from '../../utils/htmlEntities';
 import { Chart } from './Chart';
 

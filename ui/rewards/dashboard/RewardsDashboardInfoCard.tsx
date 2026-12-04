@@ -1,8 +1,8 @@
 import React from 'react';
 
-import { Image } from '@luxfi/ui/image';
+import { Image } from '@luxdao/ui/image';
 import { Link } from 'toolkit/next/link';
-import { Skeleton } from '@luxfi/ui/skeleton';
+import { Skeleton } from '@luxdao/ui/skeleton';
 
 import RewardsDashboardCard from './RewardsDashboardCard';
 

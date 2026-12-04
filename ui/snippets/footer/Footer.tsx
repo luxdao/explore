@@ -1,4 +1,4 @@
-import { Skeleton } from '@luxfi/ui/skeleton';
+import { Skeleton } from '@luxdao/ui/skeleton';
 import { useQuery } from '@tanstack/react-query';
 import React from 'react';
 

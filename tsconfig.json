@@ -28,7 +28,7 @@
     // resolution — whereas `paths` takes PRECEDENCE, and every bundler that
     // reads tsconfig (Turbopack, webpack's tsconfig-paths, Vite) applies it
     // first. A catch-all therefore captures package specifiers too: Turbopack
-    // rewrote `@luxfi/ui/tooltip` to `./@luxfi/ui/tooltip` inside the project
+    // rewrote `@luxdao/ui/tooltip` to `./@luxdao/ui/tooltip` inside the project
     // and the whole app 500'd with "Module not found", because a `paths` miss
     // is an error, not a fall-through.
     "paths": {

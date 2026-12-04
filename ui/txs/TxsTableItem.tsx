@@ -5,8 +5,8 @@ import type { Transaction } from 'types/api/transaction';
 import type { ClusterChainConfig } from 'types/multichain';
 
 import config from 'configs/app';
-import { Badge } from '@luxfi/ui/badge';
-import { TableCell, TableRow } from '@luxfi/ui/table';
+import { Badge } from '@luxdao/ui/badge';
+import { TableCell, TableRow } from '@luxdao/ui/table';
 import AddressFromTo from 'ui/shared/address/AddressFromTo';
 import BlockPendingUpdateHint from 'ui/shared/block/BlockPendingUpdateHint';
 import BlockEntity from 'ui/shared/entities/block/BlockEntity';

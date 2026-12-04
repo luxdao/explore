@@ -1,6 +1,6 @@
 import React from 'react';
 
-import { Skeleton } from '@luxfi/ui/skeleton';
+import { Skeleton } from '@luxdao/ui/skeleton';
 import { TruncatedTextTooltip } from 'toolkit/components/truncation/TruncatedTextTooltip';
 
 import CopyToClipboard from '../CopyToClipboard';

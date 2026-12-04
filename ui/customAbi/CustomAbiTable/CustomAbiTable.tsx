@@ -2,7 +2,7 @@ import React from 'react';
 
 import type { CustomAbis, CustomAbi } from 'types/api/account';
 
-import { TableBody, TableColumnHeader, TableHeader, TableRoot, TableRow } from '@luxfi/ui/table';
+import { TableBody, TableColumnHeader, TableHeader, TableRoot, TableRow } from '@luxdao/ui/table';
 
 import CustomAbiTableItem from './CustomAbiTableItem';
 

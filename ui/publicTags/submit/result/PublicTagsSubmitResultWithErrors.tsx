@@ -1,4 +1,4 @@
-import { Button } from '@luxfi/ui/button';
+import { Button } from '@luxdao/ui/button';
 import { pickBy } from 'es-toolkit';
 import React from 'react';
 

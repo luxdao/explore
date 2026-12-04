@@ -1,6 +1,6 @@
 import React from 'react';
 
-import { Radio, RadioGroup } from '@luxfi/ui/radio';
+import { Radio, RadioGroup } from '@luxdao/ui/radio';
 
 import { Section, Container, SectionHeader, SamplesStack, Sample } from './parts';
 

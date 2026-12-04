@@ -1,5 +1,5 @@
-import { Separator } from '@luxfi/ui/separator';
-import { Tooltip } from '@luxfi/ui/tooltip';
+import { Separator } from '@luxdao/ui/separator';
+import { Tooltip } from '@luxdao/ui/tooltip';
 import React from 'react';
 
 import type { NavGroupItem } from 'types/client/navigation';

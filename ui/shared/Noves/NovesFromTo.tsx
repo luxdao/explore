@@ -3,8 +3,8 @@ import React from 'react';
 
 import type { NovesResponseData } from 'types/api/noves';
 
-import { Badge } from '@luxfi/ui/badge';
-import { Skeleton } from '@luxfi/ui/skeleton';
+import { Badge } from '@luxdao/ui/badge';
+import { Skeleton } from '@luxdao/ui/skeleton';
 import type { NovesFlowViewItem } from 'ui/tx/assetFlows/utils/generateFlowViewData';
 
 import AddressEntity from '../entities/address/AddressEntity';

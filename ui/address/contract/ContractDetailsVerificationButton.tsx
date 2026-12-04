@@ -4,7 +4,7 @@ import { route } from 'nextjs-routes';
 
 import config from 'configs/app';
 import { useMultichainContext } from 'lib/contexts/multichain';
-import { Button } from '@luxfi/ui/button';
+import { Button } from '@luxdao/ui/button';
 import type { LinkProps } from 'toolkit/next/link';
 import { Link } from 'toolkit/next/link';
 

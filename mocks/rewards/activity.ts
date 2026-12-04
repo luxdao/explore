@@ -1,4 +1,4 @@
-import type { GetActivityRewardsResponse } from '@luxfi/points-types';
+import type { GetActivityRewardsResponse } from '@luxdao/points-types';
 
 export const base: GetActivityRewardsResponse = {
   items: [

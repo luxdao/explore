@@ -2,7 +2,7 @@ import React from 'react';
 
 import useIsMobile from 'lib/hooks/useIsMobile';
 import { Link } from 'toolkit/next/link';
-import { Tooltip } from '@luxfi/ui/tooltip';
+import { Tooltip } from '@luxdao/ui/tooltip';
 import IconSvg from 'ui/shared/IconSvg';
 
 interface Props {

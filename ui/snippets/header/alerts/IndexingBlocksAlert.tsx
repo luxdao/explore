@@ -10,8 +10,8 @@ import { useAppContext } from 'lib/contexts/app';
 import * as cookies from 'lib/cookies';
 import useSocketChannel from 'lib/socket/useSocketChannel';
 import useSocketMessage from 'lib/socket/useSocketMessage';
-import { Alert } from '@luxfi/ui/alert';
-import { Skeleton } from '@luxfi/ui/skeleton';
+import { Alert } from '@luxdao/ui/alert';
+import { Skeleton } from '@luxdao/ui/skeleton';
 import { nbsp, ndash } from 'toolkit/utils/htmlEntities';
 
 const IndexingBlocksAlert = () => {

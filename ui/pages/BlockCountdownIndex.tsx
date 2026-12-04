@@ -4,7 +4,7 @@ import React from 'react';
 import { routeParams } from 'nextjs/routes';
 
 import { useMultichainContext } from 'lib/contexts/multichain';
-import { Heading } from '@luxfi/ui/heading';
+import { Heading } from '@luxdao/ui/heading';
 import { FilterInput } from 'toolkit/components/filters/FilterInput';
 import ChainIcon from 'ui/shared/externalChains/ChainIcon';
 import IconSvg from 'ui/shared/IconSvg';

@@ -1,5 +1,5 @@
 import type { ApiResource } from '../types';
-import type * as stats from '@luxfi/stats-types';
+import type * as stats from '@luxdao/stats-types';
 
 export const STATS_API_RESOURCES = {
   counters: {

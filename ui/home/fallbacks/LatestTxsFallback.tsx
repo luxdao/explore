@@ -1,4 +1,4 @@
-import { TableBody, TableCell, TableRoot, TableRow } from '@luxfi/ui/table';
+import { TableBody, TableCell, TableRoot, TableRow } from '@luxdao/ui/table';
 import React from 'react';
 
 import FallbackBox from 'ui/shared/fallbacks/FallbackBox';

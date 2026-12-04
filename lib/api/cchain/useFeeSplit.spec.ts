@@ -38,7 +38,7 @@ const LIVE_MAINNET_BATCH: Array<RpcEnvelope> = [
   { id: 4, result: { chainId: 96369, feeConfig: {}, upgrades: {} } },
 ];
 
-// What a node that does not implement the luxfi/evm extension answers.
+// What a node that does not implement the lux.network/evm extension answers.
 const NO_CHAIN_CONFIG_BATCH: Array<RpcEnvelope> = [
   { id: 1, result: '0x0' },
   { id: 2, result: '0x0' },

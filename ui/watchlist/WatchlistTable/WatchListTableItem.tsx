@@ -4,11 +4,11 @@ import React, { useCallback, useState } from 'react';
 import type { WatchlistAddress } from 'types/api/account';
 
 import useApiFetch from 'lib/api/useApiFetch';
-import { Skeleton } from '@luxfi/ui/skeleton';
-import { Switch } from '@luxfi/ui/switch';
-import { TableCell, TableRow } from '@luxfi/ui/table';
-import { Tag } from '@luxfi/ui/tag';
-import { toaster } from '@luxfi/ui/toaster';
+import { Skeleton } from '@luxdao/ui/skeleton';
+import { Switch } from '@luxdao/ui/switch';
+import { TableCell, TableRow } from '@luxdao/ui/table';
+import { Tag } from '@luxdao/ui/tag';
+import { toaster } from '@luxdao/ui/toaster';
 import TableItemActionButtons from 'ui/shared/TableItemActionButtons';
 
 import WatchListAddressItem from './WatchListAddressItem';

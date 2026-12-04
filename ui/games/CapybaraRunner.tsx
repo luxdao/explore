@@ -4,8 +4,8 @@ import React from 'react';
 
 import config from 'configs/app';
 import useIsMobile from 'lib/hooks/useIsMobile';
-import { Button } from '@luxfi/ui/button';
-import { Heading } from '@luxfi/ui/heading';
+import { Button } from '@luxdao/ui/button';
+import { Heading } from '@luxdao/ui/heading';
 import { Link } from 'toolkit/next/link';
 const easterEggBadgeFeature = config.features.easterEggBadge;
 

@@ -31,7 +31,7 @@
       "public/*": [ "../../../public/*" ]
     }
   },
-  "include": [ "../../../configs/app/index.ts", "../../../global.d.ts", "../../../types/@luxfi/ui.d.ts" ],
+  "include": [ "../../../configs/app/index.ts", "../../../global.d.ts", "../../../types/@luxdao/ui.d.ts" ],
   "tsc-alias": {
     "verbose": true,
     "resolveFullPaths": true,

@@ -1,5 +1,5 @@
 import config from 'configs/app';
-import { Image } from '@luxfi/ui/image';
+import { Image } from '@luxdao/ui/image';
 
 import useNavLinkStyleProps from '../useNavLinkStyleProps';
 

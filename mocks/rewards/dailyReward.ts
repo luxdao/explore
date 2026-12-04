@@ -1,4 +1,4 @@
-import type { DailyRewardCheckResponse } from '@luxfi/points-types';
+import type { DailyRewardCheckResponse } from '@luxdao/points-types';
 
 export const base: DailyRewardCheckResponse = {
   available: true,

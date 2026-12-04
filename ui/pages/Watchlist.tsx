@@ -1,5 +1,5 @@
-import { Button } from '@luxfi/ui/button';
-import { Skeleton } from '@luxfi/ui/skeleton';
+import { Button } from '@luxdao/ui/button';
+import { Skeleton } from '@luxdao/ui/skeleton';
 import { useQueryClient } from '@tanstack/react-query';
 import React, { useCallback, useState } from 'react';
 

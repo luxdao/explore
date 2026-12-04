@@ -1,5 +1,5 @@
-import type { GetMessagesResponse, InterchainMessage } from '@luxfi/interchain-indexer-types';
-import { MessageStatus } from '@luxfi/interchain-indexer-types';
+import type { GetMessagesResponse, InterchainMessage } from '@luxdao/interchain-indexer-types';
+import { MessageStatus } from '@luxdao/interchain-indexer-types';
 
 import { config } from './config';
 import { transferA, transferB } from './transfers';

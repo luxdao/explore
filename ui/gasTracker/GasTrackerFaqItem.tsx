@@ -1,5 +1,5 @@
 
-import { AccordionItem, AccordionItemTrigger, AccordionItemContent } from '@luxfi/ui/accordion';
+import { AccordionItem, AccordionItemTrigger, AccordionItemContent } from '@luxdao/ui/accordion';
 
 interface Props {
   question: string;

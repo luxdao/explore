@@ -1,6 +1,6 @@
-import { Skeleton } from '@luxfi/ui/skeleton';
-import type { TabsProps } from '@luxfi/ui/tabs';
-import { TabsCounter, TabsList, TabsTrigger } from '@luxfi/ui/tabs';
+import { Skeleton } from '@luxdao/ui/skeleton';
+import type { TabsProps } from '@luxdao/ui/tabs';
+import { TabsCounter, TabsList, TabsTrigger } from '@luxdao/ui/tabs';
 import React from 'react';
 
 import type { TabItemRegular } from './types';
@@ -95,7 +95,7 @@ const AdaptiveTabsList = (props: Props) => {
   return (
     <TabsList
       ref={ listRef }
-      // @luxfi/ui TabsList discards Chakra style props (overflowX/w/mx/px/css…),
+      // @luxdao/ui TabsList discards Chakra style props (overflowX/w/mx/px/css…),
       // so the mobile tab-bar behavior must be expressed as Tailwind classes —
       // the only styling hook it forwards. Without this the bar can't scroll on
       // mobile and the (non-shrinking) triggers collide past the 390px edge.

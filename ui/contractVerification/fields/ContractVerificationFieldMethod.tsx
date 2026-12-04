@@ -3,10 +3,10 @@ import React from 'react';
 import type { FormFields } from '../types';
 import type { SmartContractVerificationMethod, SmartContractVerificationConfig } from 'types/client/contract';
 
-import { Heading } from '@luxfi/ui/heading';
+import { Heading } from '@luxdao/ui/heading';
 import { Link } from 'toolkit/next/link';
-import { createListCollection } from '@luxfi/ui/select';
-import type { SelectOption } from '@luxfi/ui/select';
+import { createListCollection } from '@luxdao/ui/select';
+import type { SelectOption } from '@luxdao/ui/select';
 import { FormFieldSelect } from 'toolkit/components/forms/fields/FormFieldSelect';
 import { Hint } from 'toolkit/components/Hint/Hint';
 import { nbsp } from 'toolkit/utils/htmlEntities';

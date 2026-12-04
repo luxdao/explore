@@ -2,8 +2,8 @@ import React from 'react';
 
 import type { ExternalChain } from 'types/externalChains';
 
-import { Skeleton } from '@luxfi/ui/skeleton';
-import { Tooltip } from '@luxfi/ui/tooltip';
+import { Skeleton } from '@luxdao/ui/skeleton';
+import { Tooltip } from '@luxdao/ui/tooltip';
 import CopyToClipboard from 'ui/shared/CopyToClipboard';
 
 import ChainIcon from './ChainIcon';

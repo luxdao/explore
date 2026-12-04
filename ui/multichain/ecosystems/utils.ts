@@ -1,6 +1,6 @@
 import type { ChainMetricsSortingField, ChainMetricsSortingValue } from 'types/client/multichainAggregator';
 
-import type { SelectOption } from '@luxfi/ui/select';
+import type { SelectOption } from '@luxdao/ui/select';
 
 export const SORT_OPTIONS: Array<SelectOption<ChainMetricsSortingValue>> = [
   { label: 'Default', value: 'default' },

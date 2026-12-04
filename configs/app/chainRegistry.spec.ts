@@ -70,7 +70,7 @@ describe('chain-visibility rule', () => {
 
   // The footer renders branding.sourceUrl and branding.orgName verbatim, so a
   // foreign org in either is a brand leak a reader can see. It shipped once as a
-  // hardcoded github.com/luxfi/explore version link on every brand's footer.
+  // hardcoded lux.network/explore version link on every brand's footer.
   describe('a brand host never surfaces another org', () => {
     const foreign: Record<string, Array<string>> = {
       'explore.hanzo.ai': [ 'luxfi', 'lux.network', 'zoo', 'pars' ],
@@ -88,7 +88,7 @@ describe('chain-visibility rule', () => {
 
     it('lux keeps its own source link', () => {
       atHost('explore.lux.network');
-      expect(getCurrentChain().branding.sourceUrl).toBe('https://github.com/luxfi/explore');
+      expect(getCurrentChain().branding.sourceUrl).toBe('https://github.com/luxdao/explore');
     });
 
     // zooai/explore is private: a version link there is a 404 for every visitor.

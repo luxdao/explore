@@ -1,4 +1,4 @@
-import { Separator } from '@luxfi/ui/separator';
+import { Separator } from '@luxdao/ui/separator';
 import React, { useState, useCallback, useMemo } from 'react';
 
 import type { EssentialDappsChainConfig } from 'types/client/marketplace';
@@ -7,12 +7,12 @@ import type { AllowanceType } from 'types/client/revoke';
 import { route } from 'nextjs/routes';
 
 import useIsMobile from 'lib/hooks/useIsMobile';
-import { Badge } from '@luxfi/ui/badge';
-import { Heading } from '@luxfi/ui/heading';
-import { Image } from '@luxfi/ui/image';
+import { Badge } from '@luxdao/ui/badge';
+import { Heading } from '@luxdao/ui/heading';
+import { Image } from '@luxdao/ui/image';
 import { Link } from 'toolkit/next/link';
-import { Skeleton } from '@luxfi/ui/skeleton';
-import { Tooltip } from '@luxfi/ui/tooltip';
+import { Skeleton } from '@luxdao/ui/skeleton';
+import { Tooltip } from '@luxdao/ui/tooltip';
 import TokenLogoPlaceholder from 'ui/shared/TokenLogoPlaceholder';
 
 import type useApprovalsQuery from '../hooks/useApprovalsQuery';

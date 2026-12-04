@@ -252,7 +252,7 @@ All symlinks reference this single source of truth.
   elements before blaming CSS: two things at one spot are usually two things.
   ⚠️ `NameDomainsActionBar` writes its desktop block as `flex hidden lg:block` —
   `block`, so its filter and input still stack at lg. Same family, not fixed here.
-- **@luxfi/ui's `ButtonFrame` never sets `flexDirection`.** It is `styled(View)`
+- **@luxdao/ui's `ButtonFrame` never sets `flexDirection`.** It is `styled(View)`
   on a react-native `View`, whose default is `column`, while the frame sets
   `inline-flex`, `alignItems`, `gap`, a fixed `height` and `overflow: hidden` —
   all of which only make sense for a row. Any Button with **two or more children**
@@ -287,7 +287,7 @@ All symlinks reference this single source of truth.
 
 ### Search adornments, ⌘K assistant, cross-L1 validator count (v1.1.23)
 
-- **@luxfi/ui `InputGroup` never applied its measured padding.** It measures the
+- **@luxdao/ui `InputGroup` never applied its measured padding.** It measures the
   start/end adornments with a ResizeObserver and then discards the result: the
   clone is guarded on `displayName === 'FieldInput'`, a component that does not
   exist in the package, and the props it would set (`ps`/`pe`) are Chakra style
@@ -315,7 +315,7 @@ All symlinks reference this single source of truth.
   do not assume otherwise. SPC and Osage have no publicly reachable node and are
   reported `unavailable`, never 0. Stake is **not** summed across chains: each
   bonds its own currency.
-- **⌘K assistant.** Nothing in this repo, `@luxfi/ui` or `@hanzo/gui` ships a
+- **⌘K assistant.** Nothing in this repo, `@luxdao/ui` or `@hanzo/gui` ships a
   command palette or chat (no `cmdk`), so it is the existing Dialog + one global
   listener + `pages/api/ai.ts`, which holds the credential server-side. Gated on
   `NEXT_PUBLIC_AI_ASSISTANT_ENABLED`; `AI_API_KEY` is **not** a `NEXT_PUBLIC_`
@@ -327,7 +327,7 @@ All symlinks reference this single source of truth.
 ### 🔴 Neither CI plane builds this image — measured 2026-08-06/07
 
 - `.github/workflows/*` is `runs-on: lux-build-amd64`, and
-  `gh api /orgs/luxfi/actions/runners` returns **0** — those jobs queue forever
+  `gh api /orgs/luxdao/actions/runners` returns **0** — those jobs queue forever
   (the runs on main sat 12–24h and were cancelled).
 - `.hanzo/workflows/release.yml` names a label the fleet DOES carry, but those
   runners register with **git.hanzo.ai**, and this repo is a **pull mirror**
@@ -350,7 +350,7 @@ in-pod build keeps burning CPU but nothing is ever pushed.
 ✅ The reliable path is a **Job** running `buildctl` in-cluster, so no local
 client is in the loop (`scratchpad/buildjob.yaml` shape): `moby/buildkit`
 privileged, `nodeSelector: runner-pool=1tb` + the `dedicated=ci-runner`
-toleration, `--opt context=https://github.com/luxfi/explore.git#<tag>` so
+toleration, `--opt context=https://github.com/luxdao/explore.git#<tag>` so
 buildkit clones server-side, and `DOCKER_CONFIG` pointing at a mounted GHCR
 secret so the push happens from inside the cluster.
 🪤 **Do not read "stalled" from CPU graphs.** `kubectl top pod` reads ~3m CPU /
@@ -391,7 +391,7 @@ which build is running.
 ### Shell overflow + white-on-white values + broken Menu button (v1.1.12)
 Three write-once-deploy-4 root causes from the 4-breakpoint UI audit. Built
 on-cluster (buildkit Job in `hanzo-build` ns on do-sfo3-hanzo-k8s
-runner-pool-32g, git-context clone of `luxfi/explore#main`), fanned out with
+runner-pool-32g, git-context clone of `lux.network/explore#main`), fanned out with
 `crane` to ghcr.io/{luxfi,zooai,hanzoai,parsdao}/explore:v1.1.12 (same digest
 `sha256:223b3ca2…`), rolled to all four explore-fe-* on lux-k8s/lux-mainnet.
 **Verified LIVE (Playwright/Chromium) 4 brands × {390,768,1280,1920}, 16/16
@@ -416,7 +416,7 @@ lg+ (1 at <lg = the correct mobile nav trigger).
   semantic status vars `--color-status-good/warn/bad` (#1A7A47/#B45309/#B91C1C
   light = 5.1/4.8/6.1:1; light shades for dark) that
   `getNetworkUtilizationParams` now returns (utilization = 5.13:1).
-  NOTE: `@luxfi/ui` `Skeleton` sets `style.color = props.color` verbatim — pass
+  NOTE: `@luxdao/ui` `Skeleton` sets `style.color = props.color` verbatim — pass
   it a CSS value/var, never a Chakra dot-token. ~160 `color="x.y"` call sites
   remain repo-wide; funnel value colors through `SimpleValue`.
 - **Broken "Menu" button** (`UserWalletButton.tsx`): icon+label were stacked in
@@ -454,7 +454,7 @@ org rollout is the buildkit+crane path above.
   in the kustomize resources). Certs issued in ~60s; all three now
   `ssl_verify=0`. **If an org explorer ever goes blank/stubs again, check
   `kubectl -n lux-mainnet get certificate api-explore-<org>-network-tls` first.**
-  The `@luxfi/ui` browser (Playwright) ignores TLS errors, so it renders real
+  The `@luxdao/ui` browser (Playwright) ignores TLS errors, so it renders real
   data even when the cert is bad — verify Defect-1-class bugs with a REAL
   cert-enforcing client (openssl/curl without -k), not the MCP browser.
 
@@ -474,7 +474,7 @@ org rollout is the buildkit+crane path above.
     (`HashStringShortenDynamic`, which sizes off its parent width) never bounded.
     Added `min-w-0 whitespace-normal break-words overflow-x-hidden lg:whitespace-nowrap
     lg:overflow-x-visible` — desktop unchanged.
-  - *Tab bar overlap/collide* — **`@luxfi/ui` `TabsList`/`TabsTrigger` silently
+  - *Tab bar overlap/collide* — **`@luxdao/ui` `TabsList`/`TabsTrigger` silently
     DISCARD all Chakra style props** (`overflowX`, `w`, `mx`, `css` scroll-snap,
     `flexShrink`, sticky…): they destructure them to `_overflowX` etc. and only
     forward `className`/`style`. So the mobile scroll + `flexShrink={0}` the
@@ -483,7 +483,7 @@ org rollout is the buildkit+crane path above.
     Tailwind `className` on TabsList (`overflow-x-auto snap-x -mx-3 px-3
     w-[calc(100%+24px)] lg:…`) and `className="shrink-0 snap-start"` on triggers.
     Verified: tab strip becomes a scroll container (sw 373→921) with no overlap.
-    NOTE for future work: any Chakra-style prop on `@luxfi/ui` Tabs is a no-op —
+    NOTE for future work: any Chakra-style prop on `@luxdao/ui` Tabs is a no-op —
     use `className`. `DetailedInfo.Container`'s `templateColumns` prop is likewise
     dropped (hardcoded grid); mobile is already single-column so it's benign.
   - Dev caveat: `next dev` crashes tab pages in `AdaptiveTabsMenu` (pre-existing
@@ -549,8 +549,8 @@ login page; chain switcher lists Lux/Zoo/Hanzo/SPC/Pars/Osage.
   ~7k `setReference` crashes — every popover/menu/drawer (chain switcher,
   sign-in, mobile nav) rendered transparent (page bled through). Two causes: duplicate
   `@hanzogui/*` React contexts (pinned to one 3.0.2 instance) and Tailwind v4
-  not scanning `@luxfi/ui` so the panel-surface utilities were purged. Fix:
-  `@hanzogui` pins + `@source "../node_modules/@luxfi/ui"` in `nextjs/global.css`
+  not scanning `@luxdao/ui` so the panel-surface utilities were purged. Fix:
+  `@hanzogui` pins + `@source "../node_modules/@luxdao/ui"` in `nextjs/global.css`
   + a `--color-popover-border` token.
 - **Wallet / all-chains.** `lib/web3/chains.ts` derives `brandFamilyChains`
   from `configs/app/chainRegistry` (+ matching wagmi transports); header
@@ -564,7 +564,7 @@ login page; chain switcher lists Lux/Zoo/Hanzo/SPC/Pars/Osage.
   `OIDC_SERVER_URL=https://lux.id`, `OIDC_CLIENT_ID=lux-explore-client-id`
   (issuer live; authorize `https://lux.id/v1/iam/oauth/authorize`).
 - **Deploy path (was broken).** explore.lux.network is served by Deployment
-  `explore-fe-lux` (ns `lux-mainnet`, `ghcr.io/luxfi/explore:sha-<short>`,
+  `explore-fe-lux` (ns `lux-mainnet`, `oci.hanzo.ai/luxdao/explore:sha-<short>`,
   IfNotPresent). `build-lux.yml` builds on the `lux-build` ARC pool; the deploy
   job now `kubectl set image explore-fe-lux` to the freshly built sha + waits on
   rollout — it previously restarted a non-existent `lux-frontend-mainnet` and
@@ -637,17 +637,17 @@ Two orthogonal correctness fixes shipped in one build cycle.
   VMs can never leak onto Hanzo/Zoo/Pars. Proven by
   `configs/app/primaryChains.spec.ts` (26 cases).
 - **Build/deploy:** single multi-destination kaniko Job (NO GHA), context
-  `git://github.com/luxfi/explore.git#main`, Dockerfile (base Next.js build),
+  `git://lux.network/explore.git#main`, Dockerfile (base Next.js build),
   fan-out `--destination=ghcr.io/{luxfi,zooai,hanzoai,parsdao}/explore:v1.0.14`
   (parsdao ADDED — it had no v1.0.1x image). White-label is 100% runtime via the
   `explore-env-{brand}` configmaps (APP_HOST), not baked per-brand. Deploy = bump
   all four `explore-fe-*` images to v1.0.14 in
-  `luxfi/universe k8s/lux-mainnet/explore-fe.yaml`, operator reconcile.
+  `lux.network/universe k8s/lux-mainnet/explore-fe.yaml`, operator reconcile.
 
 ### Realtime transport: Phoenix WebSocket → SSE (v1.0.13)
 - **Bug:** the FE connected realtime via Phoenix Channels
   (`wss://api-explore.lux.network/socket/v2/websocket`), but the Go backend
-  (`luxfi/explorer`) serves **no** Phoenix endpoint — its realtime is **SSE**
+  (`lux.network/explorer`) serves **no** Phoenix endpoint — its realtime is **SSE**
   at `/v1/base/realtime` (multiplexed, envelope `{event, chain, data}`, initial
   `event: CONNECT`, `: ping` keep-alive). Result: repeating `ws 404` →
   "Live updates temporarily delayed". This is a frontend-only transport
@@ -712,7 +712,7 @@ empty, never faked. Root causes + fixes:
   gas (2.5 Gwei), Total blocks/txns/wallets — `ui/home/Stats.tsx` degrades to
   RPC when the general indexer errors; `HOMEPAGE_STATS` stub is placeholder-only.
 - **Blockchain dropdown clipped its last item** ("Verified Contracts"):
-  `@luxfi/ui` `Tooltip` `variant="popover"` Content defaults to
+  `@luxdao/ui` `Tooltip` `variant="popover"` Content defaults to
   `overflow-hidden px-3 py-2`, clipping a tall menu `<ul>`. Fixed at the
   consumer (`ui/snippets/navigation/horizontal/NavLinkGroup.tsx`) via
   `contentProps={{ className:'overflow-visible px-1.5 py-2' }}` (twMerge wins)
@@ -777,7 +777,7 @@ white color that doesn't flip with the theme. Fixes:
 ### Build + deploy (NO GitHub builders)
 - Built on-cluster via kaniko (do-sfo3-hanzo-k8s ns `hanzo`, node pool
   `runner-pool-32g`, secret `kaniko-ghcr-multi`, toleration
-  `dedicated=ci-runner`): context `git://github.com/luxfi/explore.git#main`,
+  `dedicated=ci-runner`): context `git://lux.network/explore.git#main`,
   `--dockerfile Dockerfile`, fan-out `--destination` to per-brand GHCR orgs
   `ghcr.io/{luxfi,zooai,hanzoai}/explore:v1.0.10` (one digest,
   `sha256:4f980291…`). pars (`ghcr.io/parsdao/explore`) not in the fan-out
@@ -786,7 +786,7 @@ white color that doesn't flip with the theme. Fixes:
   Deployments (selector `{app:explore-fe,brand,network}`), env from
   `explore-env-<brand>` ConfigMap, pull secret `ghcr-luxfi`, svc 80→3000.
   NOT operator-managed (plain Deployments) → bump via image patch / apply.
-  Declared state: `luxfi/universe k8s/lux-mainnet/explore-fe.yaml`
+  Declared state: `lux.network/universe k8s/lux-mainnet/explore-fe.yaml`
   (+ `k8s/lux-devnet/explore-fe.yaml`).
 - App hydrates client-side (SSR HTML is an 8 KB shell) — verify the logo
   with a real browser (Playwright), not `curl | grep`.
@@ -822,16 +822,16 @@ white color that doesn't flip with the theme. Fixes:
 ### UI stack — the migration is already done; Tailwind is NOT removable
 
 - Measured: `@chakra-ui` 0 files, `@emotion` 0, `styled-system` 0, `@radix-ui`
-  **0 files in our code**. `@luxfi/ui` is imported by ~787 files.
+  **0 files in our code**. `@luxdao/ui` is imported by ~787 files.
 - The ~17 `@radix-ui/*` entries in `package.json` have zero call sites — they
-  duplicate `@luxfi/ui`'s own 13 Radix dependencies. Dead declarations, safe to
+  duplicate `@luxdao/ui`'s own 13 Radix dependencies. Dead declarations, safe to
   drop, but they are our library's internals and Radix stays in the tree.
 - **Tailwind v4 is structural, not legacy cruft.** `nextjs/global.css` has
-  `@source "../node_modules/@luxfi/ui"` precisely so Tailwind emits the
-  utilities `@luxfi/ui` itself uses; purge them and the library breaks. There is
+  `@source "../node_modules/@luxdao/ui"` precisely so Tailwind emits the
+  utilities `@luxdao/ui` itself uses; purge them and the library breaks. There is
   no `tailwind.config` — v4 is configured in CSS (`@theme`, `@custom-variant`).
 - Real remaining debt: ~137 files still pass Chakra-shaped style props
-  (`fontSize="sm"`, `w`, `borderRadius`) that `@luxfi/ui` absorbs via an
+  (`fontSize="sm"`, `w`, `borderRadius`) that `@luxdao/ui` absorbs via an
   `any`-typed compat shim. If that shim goes, those files break.
 
 ### Deployment traps
@@ -884,11 +884,11 @@ into the console of eight of the ten chain pages.
 
 ### 🪤 Deployment does not follow the tag
 `.hanzo/workflows/release.yml` builds the image and copies it to each brand
-registry, then **prints** "Pin all five brands to <tag> in luxfi/universe
+registry, then **prints** "Pin all five brands to <tag> in lux.network/universe
 deploy/lux-mainnet/". Nothing performs that pin. On 2026-08-08 GHCR held
 v1.1.28, v1.1.29 and v1.1.26 while `universe` still declared **v1.1.26** — so
 v1.1.27 (never built) and v1.1.28/29 (built, undeployed) had all been sitting.
-Moving the pin is a hand commit in `luxfi/universe`; the history does exactly
+Moving the pin is a hand commit in `lux.network/universe`; the history does exactly
 that ("move all five brands to v1.1.26").
 🪤 Only `deploy/lux-mainnet/explore-fe-*.yaml` drives CD (`cd.automated: true`,
 "CD applies this file within ~90s"). The **testnet and devnet files are

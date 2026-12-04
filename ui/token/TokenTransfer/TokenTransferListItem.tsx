@@ -5,8 +5,8 @@ import type { TokenTransfer } from 'types/api/tokenTransfer';
 import type { ClusterChainConfig } from 'types/multichain';
 
 import { hasTokenTransferValue, isConfidentialTokenType, NFT_TOKEN_TYPE_IDS } from 'lib/token/tokenTypes';
-import { Badge } from '@luxfi/ui/badge';
-import { Skeleton } from '@luxfi/ui/skeleton';
+import { Badge } from '@luxdao/ui/badge';
+import { Skeleton } from '@luxdao/ui/skeleton';
 import { TruncatedText } from 'toolkit/components/truncation/TruncatedText';
 import AddressFromTo from 'ui/shared/address/AddressFromTo';
 import NftEntity from 'ui/shared/entities/nft/NftEntity';

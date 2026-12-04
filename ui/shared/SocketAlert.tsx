@@ -1,6 +1,6 @@
 import React from 'react';
 
-import { Alert } from '@luxfi/ui/alert';
+import { Alert } from '@luxdao/ui/alert';
 import { Link } from 'toolkit/next/link';
 
 interface Props {

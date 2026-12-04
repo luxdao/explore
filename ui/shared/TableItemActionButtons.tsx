@@ -1,8 +1,8 @@
 import React from 'react';
 
 import usePreventFocusAfterModalClosing from 'lib/hooks/usePreventFocusAfterModalClosing';
-import { IconButton } from '@luxfi/ui/icon-button';
-import { Tooltip } from '@luxfi/ui/tooltip';
+import { IconButton } from '@luxdao/ui/icon-button';
+import { Tooltip } from '@luxdao/ui/tooltip';
 import IconSvg from 'ui/shared/IconSvg';
 
 type Props = {

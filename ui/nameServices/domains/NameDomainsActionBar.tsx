@@ -1,14 +1,14 @@
 import React from 'react';
 
-import type * as bens from '@luxfi/bens-types';
+import type * as bens from '@luxdao/bens-types';
 import type { EnsDomainLookupFiltersOptions } from 'types/api/ens';
 import type { PaginationParams } from 'ui/shared/pagination/types';
 
 import useIsInitialLoading from 'lib/hooks/useIsInitialLoading';
 import { cn } from 'lib/utils/cn';
-import { Button } from '@luxfi/ui/button';
-import { Checkbox, CheckboxGroup } from '@luxfi/ui/checkbox';
-import { Image } from '@luxfi/ui/image';
+import { Button } from '@luxdao/ui/button';
+import { Checkbox, CheckboxGroup } from '@luxdao/ui/checkbox';
+import { Image } from '@luxdao/ui/image';
 import { FilterInput } from 'toolkit/components/filters/FilterInput';
 import ActionBar from 'ui/shared/ActionBar';
 import PopoverFilter from 'ui/shared/filters/PopoverFilter';
@@ -18,7 +18,7 @@ import Sort from 'ui/shared/sort/Sort';
 
 import type { Sort as TSort } from './utils';
 import { SORT_OPTIONS } from './utils';
-import { createListCollection } from '@luxfi/ui/select';
+import { createListCollection } from '@luxdao/ui/select';
 
 const sortCollection = createListCollection({ items: SORT_OPTIONS });
 

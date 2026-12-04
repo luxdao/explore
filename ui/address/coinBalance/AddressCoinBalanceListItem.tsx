@@ -1,4 +1,4 @@
-import { Skeleton } from '@luxfi/ui/skeleton';
+import { Skeleton } from '@luxdao/ui/skeleton';
 import BigNumber from 'bignumber.js';
 import React from 'react';
 

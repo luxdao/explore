@@ -1,10 +1,10 @@
 import React from 'react';
 
-import type * as tac from '@luxfi/tac-operation-lifecycle-types';
+import type * as tac from '@luxdao/tac-operation-lifecycle-types';
 
 import { getTacOperationStatus } from 'lib/operations/tac';
-import type { BadgeProps } from '@luxfi/ui/badge';
-import { Badge } from '@luxfi/ui/badge';
+import type { BadgeProps } from '@luxdao/ui/badge';
+import { Badge } from '@luxdao/ui/badge';
 
 interface Props extends BadgeProps {
   type: tac.OperationType;

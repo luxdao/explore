@@ -1,6 +1,6 @@
 // EventSource-backed, Phoenix-Channels-compatible realtime transport.
 //
-// The Lux explorer Go backend (luxfi/explorer) serves realtime over
+// The Lux explorer Go backend (lux.network/explorer) serves realtime over
 // Server-Sent Events at `<socketEndpoint>/v1/base/realtime` — a single
 // multiplexed stream that wraps every hub broadcast in a JSON envelope:
 //
@@ -59,11 +59,11 @@ interface Translation {
 
 // The single place that maps the backend's hub-channel broadcasts to the
 // Blockscout-style Phoenix (topic, event) pairs the UI subscribes to.
-// Today the indexer broadcasts only "blocks" (luxfi/indexer
+// Today the indexer broadcasts only "blocks" (lux.network/indexer
 // evm/indexer.go `BroadcastBlock`). Extend here as the backend grows new
 // GLOBAL broadcast types; SCOPED events (addresses:*, tokens:*, …) arrive
 // with an explicit `topic` and need no entry.
-// The indexer broadcasts a raw EVM block (luxfi/indexer evm.EVMBlock): camelCase
+// The indexer broadcasts a raw EVM block (lux.network/indexer evm.EVMBlock): camelCase
 // keys, `number` for the height, `miner` a bare address string. The blocks the
 // UI already holds came from the REST API in Blockscout's shape: snake_case,
 // `height`, `miner` an address object, the numeric fields as strings. Both end
@@ -93,7 +93,7 @@ function toApiBlock(data: Payload): Payload {
     gas_used: str(block.gasUsed),
     base_fee_per_gas: str(block.baseFeePerGas),
     // Lux credits the whole fee to the coinbase; nothing is burnt. See
-    // formatBlock in luxfi/indexer, which this shape has to match exactly.
+    // formatBlock in lux.network/indexer, which this shape has to match exactly.
     burnt_fees: '0',
     timestamp: block.timestamp,
     transactions_count: block.txCount,

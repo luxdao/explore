@@ -1,9 +1,9 @@
 import { noop } from 'es-toolkit';
 import React from 'react';
 
-import { Checkbox } from '@luxfi/ui/checkbox';
-import type { SelectOption } from '@luxfi/ui/select';
-import { createListCollection, Select, SelectAsync } from '@luxfi/ui/select';
+import { Checkbox } from '@luxdao/ui/checkbox';
+import type { SelectOption } from '@luxdao/ui/select';
+import { createListCollection, Select, SelectAsync } from '@luxdao/ui/select';
 import PopoverFilterRadio from 'ui/shared/filters/PopoverFilterRadio';
 import IconSvg from 'ui/shared/IconSvg';
 import Sort from 'ui/shared/sort/Sort';

@@ -1,8 +1,8 @@
 import { useQueryClient } from '@tanstack/react-query';
 import React from 'react';
 
-import { Direction } from '@luxfi/zetachain-cctx-types';
-import type { ListCctxsResponse } from '@luxfi/zetachain-cctx-types';
+import { Direction } from '@luxdao/zetachain-cctx-types';
+import type { ListCctxsResponse } from '@luxdao/zetachain-cctx-types';
 import type { SocketMessage } from 'lib/socket/types';
 
 import { route } from 'nextjs-routes';

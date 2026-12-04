@@ -3,9 +3,9 @@ import React from 'react';
 
 import type { FheOperation } from 'types/api/fheOperations';
 
-import { Badge } from '@luxfi/ui/badge';
-import { Skeleton } from '@luxfi/ui/skeleton';
-import { TableCell, TableRow } from '@luxfi/ui/table';
+import { Badge } from '@luxdao/ui/badge';
+import { Skeleton } from '@luxdao/ui/skeleton';
+import { TableCell, TableRow } from '@luxdao/ui/table';
 import AddressEntity from 'ui/shared/entities/address/AddressEntity';
 import { getTypeColor } from 'ui/tx/fheOperations/utils';
 

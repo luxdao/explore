@@ -1,6 +1,6 @@
 import React from 'react';
 
-import { Button } from '@luxfi/ui/button';
+import { Button } from '@luxdao/ui/button';
 import IconSvg from 'ui/shared/IconSvg';
 import StatusTag from 'ui/shared/statusTag/StatusTag';
 

@@ -1,7 +1,7 @@
 import React from 'react';
 
-import type { AlertProps } from '@luxfi/ui/alert';
-import { Alert } from '@luxfi/ui/alert';
+import type { AlertProps } from '@luxdao/ui/alert';
+import { Alert } from '@luxdao/ui/alert';
 
 type Props = {
   html: string;

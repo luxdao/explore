@@ -5,7 +5,7 @@ import PlaceholderFileIcon from 'icons/files/placeholder.svg';
 import SolFileIcon from 'icons/files/sol.svg';
 import YulFileIcon from 'icons/files/yul.svg';
 
-import { CloseButton } from '@luxfi/ui/close-button';
+import { CloseButton } from '@luxdao/ui/close-button';
 import { Hint } from '../../../../components/Hint/Hint';
 
 const FILE_ICONS: Record<string, React.ReactNode> = {

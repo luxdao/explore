@@ -13,7 +13,7 @@ A comprehensive collection of reusable UI components and theme system for Lux Ne
 ## Installation
 
 ```bash
-npm install @luxfi/ui-toolkit
+npm install @luxdao/ui-toolkit
 ```
 
 ## Development

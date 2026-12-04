@@ -3,8 +3,8 @@ import React from 'react';
 import { route } from 'nextjs-routes';
 
 import { cn } from 'lib/utils/cn';
-import { createListCollection, Select } from '@luxfi/ui/select';
-import { Skeleton } from '@luxfi/ui/skeleton';
+import { createListCollection, Select } from '@luxdao/ui/select';
+import { Skeleton } from '@luxdao/ui/skeleton';
 import CopyToClipboard from 'ui/shared/CopyToClipboard';
 import AddressEntity from 'ui/shared/entities/address/AddressEntity';
 import LinkNewTab from 'ui/shared/links/LinkNewTab';

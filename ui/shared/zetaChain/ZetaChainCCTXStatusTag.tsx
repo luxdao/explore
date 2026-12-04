@@ -1,8 +1,8 @@
 import React from 'react';
 
-import { CctxStatus } from '@luxfi/zetachain-cctx-types';
+import { CctxStatus } from '@luxdao/zetachain-cctx-types';
 
-import { Tag } from '@luxfi/ui/tag';
+import { Tag } from '@luxdao/ui/tag';
 
 type Props = {
   status: CctxStatus;

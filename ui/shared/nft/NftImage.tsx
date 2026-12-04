@@ -1,6 +1,6 @@
 import React from 'react';
 
-import { Image } from '@luxfi/ui/image';
+import { Image } from '@luxdao/ui/image';
 
 import useLoadImageViaIpfs from './useLoadImageViaIpfs';
 import type { MediaElementProps } from './utils';

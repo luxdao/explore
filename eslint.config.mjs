@@ -27,12 +27,12 @@ const RESTRICTED_MODULES = {
     { name: 'playwright/TestApp', message: 'Please use render() fixture from test() function of playwright/lib module' },
     {
       name: '@chakra-ui/react',
-      message: 'Chakra UI has been replaced by @luxfi/ui. Import components from @luxfi/ui instead.',
+      message: 'Chakra UI has been replaced by @luxdao/ui. Import components from @luxdao/ui instead.',
     },
     {
       name: 'next/link',
       importNames: [ 'default' ],
-      message: 'Please use @luxfi/ui link component instead',
+      message: 'Please use @luxdao/ui link component instead',
     },
   ],
   patterns: [

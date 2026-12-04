@@ -4,12 +4,12 @@ import { useController, useFormContext } from 'react-hook-form';
 
 import type { FormFieldPropsBase } from './types';
 
-import { Field } from '@luxfi/ui/field';
-import type { InputProps } from '@luxfi/ui/input';
-import { Input } from '@luxfi/ui/input';
-import { InputGroup } from '@luxfi/ui/input-group';
-import type { TextareaProps } from '@luxfi/ui/textarea';
-import { Textarea } from '@luxfi/ui/textarea';
+import { Field } from '@luxdao/ui/field';
+import type { InputProps } from '@luxdao/ui/input';
+import { Input } from '@luxdao/ui/input';
+import { InputGroup } from '@luxdao/ui/input-group';
+import type { TextareaProps } from '@luxdao/ui/textarea';
+import { Textarea } from '@luxdao/ui/textarea';
 import { getFormFieldErrorText } from '../utils/getFormFieldErrorText';
 
 export interface FormFieldTextProps<

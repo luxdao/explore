@@ -4,7 +4,7 @@
   "title": "Lux Explorer",
   "domain": "explore.lux.network",
   "url": "https://explore.lux.network",
-  "github": "https://github.com/luxfi/explore",
+  "github": "https://github.com/luxdao/explore",
   "chains": [
     {
       "id": 96369,

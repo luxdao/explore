@@ -1,5 +1,5 @@
 {
-  "name": "@luxfi/ui-toolkit",
+  "name": "@luxdao/ui-toolkit",
   "version": "2.4.0-alpha",
   "description": "A comprehensive collection of reusable UI components and theme system for Lux Network explorer",
   "type": "module",
@@ -10,12 +10,12 @@
   "author": "Lux Industries Inc",
   "repository": {
     "type": "git",
-    "url": "https://github.com/luxfi/explore.git",
+    "url": "https://github.com/luxdao/explore.git",
     "directory": "toolkit/package"
   },
-  "homepage": "https://github.com/luxfi/explore/tree/main/toolkit/package",
+  "homepage": "https://github.com/luxdao/explore/tree/main/toolkit/package",
   "bugs": {
-    "url": "https://github.com/luxfi/explore/issues"
+    "url": "https://github.com/luxdao/explore/issues"
   },
   "keywords": [
     "lux",

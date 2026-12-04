@@ -1,7 +1,7 @@
 import React from 'react';
 
-import { Button } from '@luxfi/ui/button';
-import { PopoverCloseTriggerWrapper } from '@luxfi/ui/popover';
+import { Button } from '@luxdao/ui/button';
+import { PopoverCloseTriggerWrapper } from '@luxdao/ui/popover';
 
 type Props = {
   title: string;

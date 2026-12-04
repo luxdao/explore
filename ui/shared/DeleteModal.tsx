@@ -3,8 +3,8 @@ import { useMutation } from '@tanstack/react-query';
 import React, { useCallback, useState } from 'react';
 
 import useIsMobile from 'lib/hooks/useIsMobile';
-import { Button } from '@luxfi/ui/button';
-import { DialogBody, DialogContent, DialogFooter, DialogHeader, DialogRoot } from '@luxfi/ui/dialog';
+import { Button } from '@luxdao/ui/button';
+import { DialogBody, DialogContent, DialogFooter, DialogHeader, DialogRoot } from '@luxdao/ui/dialog';
 import FormSubmitAlert from 'ui/shared/FormSubmitAlert';
 
 type Props = {

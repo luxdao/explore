@@ -2,8 +2,8 @@ import React from 'react';
 
 import type { CeloEpochElectionReward, CeloEpochDetails } from 'types/api/epochs';
 
-import { IconButton } from '@luxfi/ui/icon-button';
-import { Skeleton } from '@luxfi/ui/skeleton';
+import { IconButton } from '@luxdao/ui/icon-button';
+import { Skeleton } from '@luxdao/ui/skeleton';
 import { useDisclosure } from 'toolkit/hooks/useDisclosure';
 import EpochRewardTypeTag from 'ui/shared/EpochRewardTypeTag';
 import IconSvg from 'ui/shared/IconSvg';

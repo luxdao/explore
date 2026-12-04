@@ -1,10 +1,10 @@
 import { BigNumber } from 'bignumber.js';
 import React from 'react';
 
-import { type OutboundParams, type CrossChainTx, CctxStatus } from '@luxfi/zetachain-cctx-types';
+import { type OutboundParams, type CrossChainTx, CctxStatus } from '@luxdao/zetachain-cctx-types';
 
 import config from 'configs/app';
-import { Skeleton } from '@luxfi/ui/skeleton';
+import { Skeleton } from '@luxdao/ui/skeleton';
 import AddressEntityZetaChain from 'ui/shared/entities/address/AddressEntityZetaChain';
 import TxEntity from 'ui/shared/entities/tx/TxEntity';
 import TxEntityZetaChainCC from 'ui/shared/entities/tx/TxEntityZetaChainCC';

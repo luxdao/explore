@@ -1,4 +1,4 @@
-import { Progress } from '@luxfi/ui/progress';
+import { Progress } from '@luxdao/ui/progress';
 import { clamp } from 'es-toolkit';
 
 import IconSvg from 'ui/shared/IconSvg';

@@ -1,5 +1,5 @@
-import type * as multichain from '@luxfi/multichain-aggregator-types';
-import type * as stats from '@luxfi/stats-types';
+import type * as multichain from '@luxdao/multichain-aggregator-types';
+import type * as stats from '@luxdao/stats-types';
 import type { AddressTokenItem } from 'types/client/multichainAggregator';
 
 import { ADDRESS_HASH } from './addressParams';

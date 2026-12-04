@@ -11,7 +11,7 @@ The LUX Network explorer uses a custom Docker image with LUX branding applied vi
 ## Key Components
 
 ### 1. Docker Image
-- **Image**: `ghcr.io/luxfi/explore:latest`
+- **Image**: `oci.hanzo.ai/luxdao/explore:latest`
 - **Base**: Built on `ghcr.io/blockscout/frontend:latest`
 - **Location**: GitHub Container Registry
 
@@ -27,7 +27,7 @@ The LUX Network explorer uses a custom Docker image with LUX branding applied vi
 ```yaml
 services:
   frontend:
-    image: ghcr.io/luxfi/explore:latest
+    image: oci.hanzo.ai/luxdao/explore:latest
     container_name: 'explore-lux'
     ports:
       - 3000:3000
@@ -57,7 +57,7 @@ The `.github/workflows/build-lux.yml` workflow automatically builds and pushes t
 ### Local Development
 ```bash
 # Pull latest image
-docker pull ghcr.io/luxfi/explore:latest
+docker pull oci.hanzo.ai/luxdao/explore:latest
 
 # Start the service
 cd /home/z/blockscout
@@ -98,8 +98,8 @@ docker logs explore-lux
 docker-compose -f docker-luxnet/frontend.yml restart
 
 # Rebuild and push image
-docker build -f Dockerfile.branded -t ghcr.io/luxfi/explore:latest .
-docker push ghcr.io/luxfi/explore:latest
+docker build -f Dockerfile.branded -t oci.hanzo.ai/luxdao/explore:latest .
+docker push oci.hanzo.ai/luxdao/explore:latest
 ```
 
 ## Support

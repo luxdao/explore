@@ -5,8 +5,8 @@ import type { ClusterChainConfig } from 'types/multichain';
 
 import config from 'configs/app';
 import { isConfidentialTokenType } from 'lib/token/tokenTypes';
-import { Badge } from '@luxfi/ui/badge';
-import { Skeleton } from '@luxfi/ui/skeleton';
+import { Badge } from '@luxdao/ui/badge';
+import { Skeleton } from '@luxdao/ui/skeleton';
 import type { ColumnsIds } from 'ui/advancedFilter/constants';
 import AddressFromToIcon from 'ui/shared/address/AddressFromToIcon';
 import AddressEntity from 'ui/shared/entities/address/AddressEntity';

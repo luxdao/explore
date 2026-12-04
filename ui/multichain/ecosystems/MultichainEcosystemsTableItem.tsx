@@ -1,10 +1,10 @@
-import { IconButton } from '@luxfi/ui/icon-button';
-import { Skeleton } from '@luxfi/ui/skeleton';
-import { TableCell, TableRow } from '@luxfi/ui/table';
-import { Tooltip } from '@luxfi/ui/tooltip';
+import { IconButton } from '@luxdao/ui/icon-button';
+import { Skeleton } from '@luxdao/ui/skeleton';
+import { TableCell, TableRow } from '@luxdao/ui/table';
+import { Tooltip } from '@luxdao/ui/tooltip';
 import React from 'react';
 
-import type * as multichain from '@luxfi/multichain-aggregator-types';
+import type * as multichain from '@luxdao/multichain-aggregator-types';
 import type { ClusterChainConfig } from 'types/multichain';
 
 import useAddChainClick from 'lib/web3/useAddChainClick';

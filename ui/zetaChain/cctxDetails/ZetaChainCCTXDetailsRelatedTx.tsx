@@ -1,8 +1,8 @@
 import React from 'react';
 
-import { type RelatedCctx, CctxStatusReduced } from '@luxfi/zetachain-cctx-types';
+import { type RelatedCctx, CctxStatusReduced } from '@luxdao/zetachain-cctx-types';
 
-import { Skeleton } from '@luxfi/ui/skeleton';
+import { Skeleton } from '@luxdao/ui/skeleton';
 import TxEntityZetaChainCC from 'ui/shared/entities/tx/TxEntityZetaChainCC';
 import ChainIcon from 'ui/shared/externalChains/ChainIcon';
 import IconSvg from 'ui/shared/IconSvg';

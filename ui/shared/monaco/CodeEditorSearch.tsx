@@ -4,9 +4,9 @@ import React from 'react';
 import type { File, Monaco, SearchResult } from './types';
 
 import useDebounce from 'lib/hooks/useDebounce';
-import { AccordionRoot } from '@luxfi/ui/accordion';
-import { Input } from '@luxfi/ui/input';
-import { InputGroup } from '@luxfi/ui/input-group';
+import { AccordionRoot } from '@luxdao/ui/accordion';
+import { Input } from '@luxdao/ui/input';
+import { InputGroup } from '@luxdao/ui/input-group';
 
 import CodeEditorSearchSection from './CodeEditorSearchSection';
 import CoderEditorCollapseButton from './CoderEditorCollapseButton';

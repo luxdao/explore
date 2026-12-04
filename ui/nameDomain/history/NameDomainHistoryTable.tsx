@@ -1,8 +1,8 @@
 import React from 'react';
 
-import type * as bens from '@luxfi/bens-types';
+import type * as bens from '@luxdao/bens-types';
 
-import { TableBody, TableColumnHeader, TableColumnHeaderSortable, TableHeaderSticky, TableRoot, TableRow } from '@luxfi/ui/table';
+import { TableBody, TableColumnHeader, TableColumnHeaderSortable, TableHeaderSticky, TableRoot, TableRow } from '@luxdao/ui/table';
 import TimeFormatToggle from 'ui/shared/time/TimeFormatToggle';
 
 import NameDomainHistoryTableItem from './NameDomainHistoryTableItem';

@@ -1,7 +1,7 @@
-import { Image } from '@luxfi/ui/image';
-import { Progress } from '@luxfi/ui/progress';
+import { Image } from '@luxdao/ui/image';
+import { Progress } from '@luxdao/ui/progress';
 
-import type { GetAvailableBadgesResponse } from '@luxfi/points-types';
+import type { GetAvailableBadgesResponse } from '@luxdao/points-types';
 
 import { Link } from 'toolkit/next/link';
 

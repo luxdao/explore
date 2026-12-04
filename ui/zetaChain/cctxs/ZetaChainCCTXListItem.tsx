@@ -1,9 +1,9 @@
 import React from 'react';
 
-import type { CctxListItem } from '@luxfi/zetachain-cctx-types';
+import type { CctxListItem } from '@luxdao/zetachain-cctx-types';
 
 import dayjs from 'lib/date/dayjs';
-import { Skeleton } from '@luxfi/ui/skeleton';
+import { Skeleton } from '@luxdao/ui/skeleton';
 import { SECOND } from 'toolkit/utils/consts';
 import AddressEntityZetaChain from 'ui/shared/entities/address/AddressEntityZetaChain';
 import TxEntityZetaChainCC from 'ui/shared/entities/tx/TxEntityZetaChainCC';

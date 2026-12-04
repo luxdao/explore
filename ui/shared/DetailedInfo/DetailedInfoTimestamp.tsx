@@ -2,11 +2,11 @@ import React from 'react';
 
 import { useSettingsContext } from 'lib/contexts/settings';
 import dayjs from 'lib/date/dayjs';
-import { IconButton } from '@luxfi/ui/icon-button';
-import type { SelectOption } from '@luxfi/ui/select';
-import { createListCollection } from '@luxfi/ui/select';
-import { SelectContent, SelectItem, SelectRoot, SelectControl } from '@luxfi/ui/select';
-import { Skeleton } from '@luxfi/ui/skeleton';
+import { IconButton } from '@luxdao/ui/icon-button';
+import type { SelectOption } from '@luxdao/ui/select';
+import { createListCollection } from '@luxdao/ui/select';
+import { SelectContent, SelectItem, SelectRoot, SelectControl } from '@luxdao/ui/select';
+import { Skeleton } from '@luxdao/ui/skeleton';
 import { TruncatedText } from 'toolkit/components/truncation/TruncatedText';
 import IconSvg from 'ui/shared/IconSvg';
 import TextSeparator from 'ui/shared/TextSeparator';

@@ -1,7 +1,7 @@
 /*
  * The token layer.
  *
- * COLOUR is @luxfi/ui's. One achromatic ladder, two state hues, and the
+ * COLOUR is @luxdao/ui's. One achromatic ladder, two state hues, and the
  * --lux-accent hook a hostname retints. It declares colour and nothing else —
  * measured: no space ramp, no type ramp, no radius, no z, no grid among its 348
  * properties.
@@ -20,7 +20,7 @@
  * become the explorer's ramps when Tailwind leaves and there is one ramp to own;
  * until then two sets under one set of names is a silent fork, not a migration.
  */
-@import '@luxfi/ui/tokens.css';
+@import '@luxdao/ui/tokens.css';
 
 /*
  * Where a reader's own settings land.
@@ -48,7 +48,7 @@
  *
  *   --font-sans   the face. `font` picks one; Tailwind's font-sans utility
  *                 already resolves through this property.
- *   --primary     the accent, which @luxfi/ui components read.
+ *   --primary     the accent, which @luxdao/ui components read.
  *
  * The `ratio` and `modular` axes are inert on this surface and will stay inert
  * while Tailwind owns the ramp: both reshape the SPACING BETWEEN rungs, which
@@ -63,7 +63,7 @@
  * Binding them here would mean `--lux-accent: var(--primary)` against a sheet
  * that already says `--primary: var(--lux-accent)` — a cycle, and a cycle in CSS
  * is not an error, it is both properties resolving to nothing. The hook belongs
- * in @luxfi/ui, one line: give --lux-accent a reader-settable fallback.
+ * in @luxdao/ui, one line: give --lux-accent a reader-settable fallback.
  */
 @theme {
   --spacing: calc(0.25rem * var(--density, 1));

@@ -1,9 +1,9 @@
 {
-  "name": "@luxfi/explore-vite",
+  "name": "@luxdao/explore-vite",
   "version": "0.1.0-wip",
   "private": true,
   "type": "module",
-  "description": "WIP Vite 8 + React 19 SPA rewrite of @luxfi/explore. Scaffold only — see LLM.md.",
+  "description": "WIP Vite 8 + React 19 SPA rewrite of @luxdao/explore. Scaffold only — see LLM.md.",
   "scripts": {
     "dev": "vite",
     "build": "tsc -b && vite build",

@@ -3,7 +3,7 @@ import React from 'react';
 import config from 'configs/app';
 import { useAppContext } from 'lib/contexts/app';
 import * as cookies from 'lib/cookies';
-import { Switch } from '@luxfi/ui/switch';
+import { Switch } from '@luxdao/ui/switch';
 
 const SettingsPoorReputationTokens = () => {
   const { cookies: appCookies } = useAppContext();

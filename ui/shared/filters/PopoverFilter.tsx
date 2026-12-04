@@ -1,7 +1,7 @@
 import React from 'react';
 
-import type { PopoverContentProps } from '@luxfi/ui/popover';
-import { PopoverBody, PopoverContent, PopoverTrigger, PopoverRoot } from '@luxfi/ui/popover';
+import type { PopoverContentProps } from '@luxdao/ui/popover';
+import { PopoverBody, PopoverContent, PopoverTrigger, PopoverRoot } from '@luxdao/ui/popover';
 import FilterButton from 'ui/shared/filters/FilterButton';
 
 interface Props {

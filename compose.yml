@@ -25,7 +25,7 @@ services:
       - explorer-network
 
   backend:
-    image: ghcr.io/luxfi/explorer:latest
+    image: oci.hanzo.ai/luxdao/explorer:latest
     container_name: lux-backend
     restart: unless-stopped
     depends_on:
@@ -49,7 +49,7 @@ services:
       - explorer-network
 
   stats:
-    image: ghcr.io/luxfi/explorer-stats:latest
+    image: oci.hanzo.ai/luxdao/explorer-stats:latest
     container_name: lux-stats
     restart: unless-stopped
     depends_on:
@@ -70,7 +70,7 @@ services:
       - explorer-network
 
   visualizer:
-    image: ghcr.io/luxfi/explorer-visualizer:latest
+    image: oci.hanzo.ai/luxdao/explorer-visualizer:latest
     container_name: lux-visualizer
     restart: unless-stopped
     ports:

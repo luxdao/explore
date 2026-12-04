@@ -2,9 +2,9 @@ import React from 'react';
 
 import type { CeloEpochRewardsType } from 'types/api/epochs';
 
-import type { BadgeProps } from '@luxfi/ui/badge';
-import { Badge } from '@luxfi/ui/badge';
-import { Tooltip } from '@luxfi/ui/tooltip';
+import type { BadgeProps } from '@luxdao/ui/badge';
+import { Badge } from '@luxdao/ui/badge';
+import { Tooltip } from '@luxdao/ui/tooltip';
 
 type Props = {
   type: CeloEpochRewardsType;

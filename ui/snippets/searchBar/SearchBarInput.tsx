@@ -1,5 +1,5 @@
-import { Input } from '@luxfi/ui/input';
-import { InputGroup } from '@luxfi/ui/input-group';
+import { Input } from '@luxdao/ui/input';
+import { InputGroup } from '@luxdao/ui/input-group';
 import React from 'react';
 import type { ChangeEvent, FormEvent, FocusEvent } from 'react';
 

@@ -1,4 +1,4 @@
-import type { GetReferralDataResponse } from '@luxfi/points-types';
+import type { GetReferralDataResponse } from '@luxdao/points-types';
 
 export const base: GetReferralDataResponse = {
   code: 'QWERTY',

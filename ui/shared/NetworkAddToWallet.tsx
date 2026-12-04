@@ -1,4 +1,4 @@
-import { Button } from '@luxfi/ui/button';
+import { Button } from '@luxdao/ui/button';
 import React from 'react';
 
 import config from 'configs/app';

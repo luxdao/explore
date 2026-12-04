@@ -1,8 +1,8 @@
 import React from 'react';
 
 import config from 'configs/app';
-import { Tag, type TagProps } from '@luxfi/ui/tag';
-import { Tooltip } from '@luxfi/ui/tooltip';
+import { Tag, type TagProps } from '@luxdao/ui/tag';
+import { Tooltip } from '@luxdao/ui/tooltip';
 
 interface Props extends TagProps {
   chainConfig?: typeof config;

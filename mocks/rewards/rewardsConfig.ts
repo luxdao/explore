@@ -1,4 +1,4 @@
-import type { GetConfigResponse } from '@luxfi/points-types';
+import type { GetConfigResponse } from '@luxdao/points-types';
 
 export const base: GetConfigResponse = {
   rewards: {

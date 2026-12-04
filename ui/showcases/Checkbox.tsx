@@ -1,6 +1,6 @@
 import React from 'react';
 
-import { Checkbox, CheckboxGroup } from '@luxfi/ui/checkbox';
+import { Checkbox, CheckboxGroup } from '@luxdao/ui/checkbox';
 
 import { Section, Container, SectionHeader, SamplesStack, Sample } from './parts';
 

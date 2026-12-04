@@ -5,10 +5,10 @@ import type { HighlightsBannerConfig } from 'types/homepage';
 import config from 'configs/app';
 import { cn } from 'lib/utils/cn';
 import { useColorModeValue } from 'toolkit/next/color-mode';
-import { Heading } from '@luxfi/ui/heading';
-import { Image } from '@luxfi/ui/image';
+import { Heading } from '@luxdao/ui/heading';
+import { Image } from '@luxdao/ui/image';
 import { Link } from 'toolkit/next/link';
-import { Skeleton } from '@luxfi/ui/skeleton';
+import { Skeleton } from '@luxdao/ui/skeleton';
 
 interface ContainerProps extends Omit<Props, 'totalNum'> {
   children: React.ReactNode;

@@ -4,8 +4,8 @@ import { useController, useFormContext } from 'react-hook-form';
 
 import type { FormFieldPropsBase } from './types';
 
-import type { SelectProps } from '@luxfi/ui/select';
-import { Select } from '@luxfi/ui/select';
+import type { SelectProps } from '@luxdao/ui/select';
+import { Select } from '@luxdao/ui/select';
 import { getFormFieldErrorText } from '../utils/getFormFieldErrorText';
 
 export type FormFieldSelectProps<

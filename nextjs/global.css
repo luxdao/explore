@@ -4,9 +4,9 @@
 @plugin "tailwindcss-animate";
 
 /*
- * Scan the @luxfi/ui component library for Tailwind classes.
+ * Scan the @luxdao/ui component library for Tailwind classes.
  *
- * @luxfi/ui ships pre-built components whose className strings use arbitrary
+ * @luxdao/ui ships pre-built components whose className strings use arbitrary
  * Tailwind utilities that resolve design tokens — e.g. the popover / menu /
  * drawer surfaces are styled with bg-[var(--color-popover-bg)],
  * bg-[var(--color-drawer-bg)], shadow-[var(--shadow-popover)] and
@@ -17,7 +17,7 @@
  * through and the content is unreadable. Sourcing the package makes Tailwind
  * emit the utilities so the panels get their solid token-driven backgrounds.
  */
-@source "../node_modules/@luxfi/ui";
+@source "../node_modules/@luxdao/ui";
 
 /*
  * Tailwind v4 theme configuration
@@ -27,7 +27,7 @@
  *
  * The block below is the TAILWIND BRIDGE: names registered so a call site can
  * write `text-good` or `bg-gray-100` and get a utility, with the values coming
- * from @luxfi/ui. It exists because Tailwind is here and it goes when Tailwind
+ * from @luxdao/ui. It exists because Tailwind is here and it goes when Tailwind
  * goes. The other @theme, in styles/tokens.css, is a different thing with a
  * different lifetime — it binds a reader's own settings to the ramps, and it
  * outlives Tailwind. Two blocks, two reasons; Tailwind merges them.
@@ -201,7 +201,7 @@
   /* --- Palette rungs ---
      Self-references, like the badge block above: they exist so Tailwind emits
      the `bg-gray-100` / `text-red-500` utilities, while the VALUES come from
-     @luxfi/ui/tokens.css (imported outside any @layer at the top, so it wins).
+     @luxdao/ui/tokens.css (imported outside any @layer at the top, so it wins).
      This block used to hold literals, which is how the explorer kept its own
      browns after the token set went monochrome:
        --color-orange-50 #FFFAF0  --color-orange-100 #FEEBCB
@@ -246,7 +246,7 @@
 }
 
 /*
- * Motion lives in @luxfi/ui/tokens.css (imported above via styles/tokens.css):
+ * Motion lives in @luxdao/ui/tokens.css (imported above via styles/tokens.css):
  * durations, curves, enter/exit, hover/press, the skeleton, and one global
  * prefers-reduced-motion rule. Add a move to the design system, never here.
  *

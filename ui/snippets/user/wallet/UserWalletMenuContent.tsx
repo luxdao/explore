@@ -1,9 +1,9 @@
-import { Separator } from '@luxfi/ui/separator';
+import { Separator } from '@luxdao/ui/separator';
 import React from 'react';
 
 import delay from 'lib/delay';
-import { Button } from '@luxfi/ui/button';
-import { IconButton } from '@luxfi/ui/icon-button';
+import { Button } from '@luxdao/ui/button';
+import { IconButton } from '@luxdao/ui/icon-button';
 import AddressEntity from 'ui/shared/entities/address/AddressEntity';
 import IconSvg from 'ui/shared/IconSvg';
 import SettingsAddressFormat from 'ui/snippets/topBar/settings/SettingsAddressFormat';

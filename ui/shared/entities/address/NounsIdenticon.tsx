@@ -3,7 +3,7 @@ import { buildSVG } from '@nouns/sdk';
 import CryptoJS from 'crypto-js';
 import React from 'react';
 
-import { Image } from '@luxfi/ui/image';
+import { Image } from '@luxdao/ui/image';
 
 const { palette } = ImageData;
 

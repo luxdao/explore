@@ -1,6 +1,6 @@
 import React from 'react';
 
-import { CollapsibleList } from '@luxfi/ui/collapsible';
+import { CollapsibleList } from '@luxdao/ui/collapsible';
 import NftEntity from 'ui/shared/entities/nft/NftEntity';
 
 interface Props {

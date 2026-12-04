@@ -15,7 +15,7 @@ metadata:
   labels: {app: explore-fe, brand: lux, network: mainnet}
 data:
   # Brand identity. Intended to be baked into the image, but the current
-  # ghcr.io/luxfi/explore image does not set NETWORK_NAME/currency as runtime
+  # oci.hanzo.ai/luxdao/explore image does not set NETWORK_NAME/currency as runtime
   # env, so make_envs_script.sh never writes them to window.__envs and the
   # client renders "undefined stats" / undefined currency. Source them here
   # (make_envs reads pod env at startup) until the image bakes them.

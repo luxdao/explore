@@ -1,6 +1,6 @@
 import React from 'react';
 
-import { Badge } from '@luxfi/ui/badge';
+import { Badge } from '@luxdao/ui/badge';
 
 import PageTitle from '../PageTitle';
 

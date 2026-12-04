@@ -1,7 +1,7 @@
 import React from 'react';
 
-import type { ButtonGroupRadioProps } from '@luxfi/ui/button';
-import { Button, ButtonGroupRadio } from '@luxfi/ui/button';
+import type { ButtonGroupRadioProps } from '@luxdao/ui/button';
+import { Button, ButtonGroupRadio } from '@luxdao/ui/button';
 import IconSvg from 'ui/shared/IconSvg';
 
 import type { TNftDisplayType } from './useAddressNftQuery';

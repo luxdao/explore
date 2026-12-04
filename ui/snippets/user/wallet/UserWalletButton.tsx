@@ -1,5 +1,5 @@
-import { Button, type ButtonProps } from '@luxfi/ui/button';
-import { Tooltip } from '@luxfi/ui/tooltip';
+import { Button, type ButtonProps } from '@luxdao/ui/button';
+import { Tooltip } from '@luxdao/ui/tooltip';
 import React from 'react';
 
 import useIsMobile from 'lib/hooks/useIsMobile';

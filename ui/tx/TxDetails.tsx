@@ -1,7 +1,7 @@
 import type { UseQueryResult } from '@tanstack/react-query';
 import React from 'react';
 
-import type * as tac from '@luxfi/tac-operation-lifecycle-types';
+import type * as tac from '@luxdao/tac-operation-lifecycle-types';
 
 import type { ResourceError } from 'lib/api/resources';
 import TestnetWarning from 'ui/shared/alerts/TestnetWarning';

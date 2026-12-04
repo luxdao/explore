@@ -1,7 +1,7 @@
 import React from 'react';
 
-import type { CollapsibleDetailsProps } from '@luxfi/ui/collapsible';
-import { CollapsibleDetails } from '@luxfi/ui/collapsible';
+import type { CollapsibleDetailsProps } from '@luxdao/ui/collapsible';
+import { CollapsibleDetails } from '@luxdao/ui/collapsible';
 import { Hint } from 'toolkit/components/Hint/Hint';
 import { TruncatedText } from 'toolkit/components/truncation/TruncatedText';
 

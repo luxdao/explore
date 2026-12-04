@@ -70,7 +70,7 @@ function buildManifest(entries) {
     title: 'Lux Explorer',
     domain: 'explore.lux.network',
     url: 'https://explore.lux.network',
-    github: 'https://github.com/luxfi/explore',
+    github: 'https://github.com/luxdao/explore',
     chains,
     peers: [],
     capabilities: [ 'blocks', 'transactions', 'accounts', 'tokens' ],

@@ -4,9 +4,9 @@ import type { FeaturedNetwork, NetworkGroup } from 'types/networks';
 
 import config from 'configs/app';
 import { Link } from 'toolkit/next/link';
-import { PopoverBody, PopoverContent } from '@luxfi/ui/popover';
-import { Skeleton } from '@luxfi/ui/skeleton';
-import { TabsContent, TabsList, TabsRoot, TabsTrigger } from '@luxfi/ui/tabs';
+import { PopoverBody, PopoverContent } from '@luxdao/ui/popover';
+import { Skeleton } from '@luxdao/ui/skeleton';
+import { TabsContent, TabsList, TabsRoot, TabsTrigger } from '@luxdao/ui/tabs';
 
 import NetworkMenuLink from './NetworkMenuLink';
 

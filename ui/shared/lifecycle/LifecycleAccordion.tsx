@@ -2,8 +2,8 @@ import React from 'react';
 
 import type { StepStatus } from './types';
 
-import { AccordionItem, AccordionItemContent, AccordionItemTrigger, AccordionRoot } from '@luxfi/ui/accordion';
-import { Skeleton } from '@luxfi/ui/skeleton';
+import { AccordionItem, AccordionItemContent, AccordionItemTrigger, AccordionRoot } from '@luxdao/ui/accordion';
+import { Skeleton } from '@luxdao/ui/skeleton';
 import IconSvg from 'ui/shared/IconSvg';
 
 export const Root = (props: React.ComponentPropsWithoutRef<typeof AccordionRoot>) => {

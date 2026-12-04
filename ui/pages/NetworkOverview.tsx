@@ -1,6 +1,6 @@
-import { Heading } from '@luxfi/ui/heading';
-import { Skeleton } from '@luxfi/ui/skeleton';
-import { Tag } from '@luxfi/ui/tag';
+import { Heading } from '@luxdao/ui/heading';
+import { Skeleton } from '@luxdao/ui/skeleton';
+import { Tag } from '@luxdao/ui/tag';
 import React from 'react';
 
 import config from 'configs/app';

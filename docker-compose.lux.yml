@@ -5,7 +5,7 @@ services:
     build:
       context: .
       dockerfile: Dockerfile
-    image: ghcr.io/luxfi/explore:lux-custom
+    image: oci.hanzo.ai/luxdao/explore:lux-custom
     container_name: explore-lux
     restart: unless-stopped
     ports:

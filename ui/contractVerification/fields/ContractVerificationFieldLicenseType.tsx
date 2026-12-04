@@ -3,8 +3,8 @@ import React from 'react';
 import type { FormFields } from '../types';
 
 import { CONTRACT_LICENSES } from 'lib/contracts/licenses';
-import { createListCollection } from '@luxfi/ui/select';
-import type { SelectOption } from '@luxfi/ui/select';
+import { createListCollection } from '@luxdao/ui/select';
+import type { SelectOption } from '@luxdao/ui/select';
 import { FormFieldSelect } from 'toolkit/components/forms/fields/FormFieldSelect';
 
 import ContractVerificationFormRow from '../ContractVerificationFormRow';

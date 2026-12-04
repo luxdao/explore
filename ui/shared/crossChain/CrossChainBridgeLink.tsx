@@ -1,9 +1,9 @@
 import React from 'react';
 
-import type { BridgeInfo } from '@luxfi/interchain-indexer-types';
+import type { BridgeInfo } from '@luxdao/interchain-indexer-types';
 
 import { Link } from 'toolkit/next/link';
-import { Skeleton } from '@luxfi/ui/skeleton';
+import { Skeleton } from '@luxdao/ui/skeleton';
 
 interface Props {
   data: BridgeInfo | undefined;

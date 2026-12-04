@@ -1,5 +1,5 @@
-import type * as bens from '@luxfi/bens-types';
-import type * as tac from '@luxfi/tac-operation-lifecycle-types';
+import type * as bens from '@luxdao/bens-types';
+import type * as tac from '@luxdao/tac-operation-lifecycle-types';
 import type { TokenReputation, TokenType } from 'types/api/token';
 
 import type { AddressMetadataTagApi } from './addressMetadata';

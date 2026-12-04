@@ -1,5 +1,5 @@
 // C-Chain native DEX (0x9999 V4 PoolManager) subgraph types.
-// Source: the explorer's embedded luxfi/graph "dex" (CLOB) subgraph, served at
+// Source: the explorer's embedded lux.network/graph "dex" (CLOB) subgraph, served at
 // `${config.apis.general.endpoint}/v1/graph/cchain/dex/graphql`. Markets are
 // emitted by the on-chain Initialize event and fills by the DEXFill event.
 

@@ -3,7 +3,7 @@ import React, { useCallback, useEffect, useRef } from 'react';
 
 import config from 'configs/app';
 import { cn } from 'lib/utils/cn';
-import { Skeleton } from '@luxfi/ui/skeleton';
+import { Skeleton } from '@luxdao/ui/skeleton';
 
 const adTextFeature = config.features.adsText;
 

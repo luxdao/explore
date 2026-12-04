@@ -1,6 +1,6 @@
-import type { ButtonProps } from '@luxfi/ui/button';
-import { Button } from '@luxfi/ui/button';
-import { Skeleton } from '@luxfi/ui/skeleton';
+import type { ButtonProps } from '@luxdao/ui/button';
+import { Button } from '@luxdao/ui/button';
+import { Skeleton } from '@luxdao/ui/skeleton';
 import React from 'react';
 
 import IconSvg from 'ui/shared/IconSvg';

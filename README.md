@@ -4,7 +4,7 @@
 
 > The standalone Next.js frontend in this repo is no longer deployed.
 > Its build output is embedded directly into the Lux Explorer Go
-> binary (`ghcr.io/luxfi/explorer:1.2.1`) via `go:embed`. Run that
+> binary (`oci.hanzo.ai/luxdao/explorer:1.2.1`) via `go:embed`. Run that
 > single binary in production.
 >
 > This repo is preserved as the source of the embedded SPA assets.

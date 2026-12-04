@@ -7,7 +7,7 @@ import config from 'configs/app';
 import dayjs from 'lib/date/dayjs';
 import shortenString from 'lib/shortenString';
 import { Link } from 'toolkit/next/link';
-import { Tag } from '@luxfi/ui/tag';
+import { Tag } from '@luxdao/ui/tag';
 import { SECOND } from 'toolkit/utils/consts';
 import IconSvg from 'ui/shared/IconSvg';
 import useZetaChainConfig from 'ui/zetaChain/useZetaChainConfig';

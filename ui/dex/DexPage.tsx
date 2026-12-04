@@ -6,7 +6,7 @@
 // only its own state, in the vocabulary of lib/api/venueStatus. All data is
 // real and network-aware — there is no mock/demo path.
 
-import { Skeleton } from '@luxfi/ui/skeleton';
+import { Skeleton } from '@luxdao/ui/skeleton';
 import BigNumber from 'bignumber.js';
 import React from 'react';
 

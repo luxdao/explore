@@ -1,9 +1,9 @@
 import React from 'react';
 
-import type { GetInstancesResponse } from '@luxfi/points-types';
+import type { GetInstancesResponse } from '@luxdao/points-types';
 
-import { DialogBody, DialogContent, DialogRoot, DialogHeader } from '@luxfi/ui/dialog';
-import { Image } from '@luxfi/ui/image';
+import { DialogBody, DialogContent, DialogRoot, DialogHeader } from '@luxdao/ui/dialog';
+import { Image } from '@luxdao/ui/image';
 import { Link } from 'toolkit/next/link';
 import IconSvg from 'ui/shared/IconSvg';
 

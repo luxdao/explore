@@ -1,15 +1,15 @@
 import { isEqual } from 'es-toolkit';
 import React from 'react';
 
-import type { Token } from '@luxfi/zetachain-cctx-types';
+import type { Token } from '@luxdao/zetachain-cctx-types';
 import type { TokenInfo } from 'types/api/token';
 import { ZETA_CHAIN_CCTX_COIN_TYPE_FILTER, type ZetaChainCCTXFilterParams } from 'types/client/zetaChain';
 
 import config from 'configs/app';
 import useApiQuery from 'lib/api/useApiQuery';
 import useDebounce from 'lib/hooks/useDebounce';
-import { PopoverCloseTriggerWrapper } from '@luxfi/ui/popover';
-import { Tag } from '@luxfi/ui/tag';
+import { PopoverCloseTriggerWrapper } from '@luxdao/ui/popover';
+import { Tag } from '@luxdao/ui/tag';
 import { ClearButton } from 'toolkit/components/buttons/ClearButton';
 import { FilterInput } from 'toolkit/components/filters/FilterInput';
 import * as TokenEntity from 'ui/shared/entities/token/TokenEntity';

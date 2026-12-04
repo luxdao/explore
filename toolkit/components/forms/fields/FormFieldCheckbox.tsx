@@ -3,8 +3,8 @@ import { useController, useFormContext, type FieldValues, type Path } from 'reac
 
 import type { FormFieldPropsBase } from './types';
 
-import { Checkbox } from '@luxfi/ui/checkbox';
-import type { CheckboxProps } from '@luxfi/ui/checkbox';
+import { Checkbox } from '@luxdao/ui/checkbox';
+import type { CheckboxProps } from '@luxdao/ui/checkbox';
 
 export interface FormFieldCheckboxProps<
   FormFields extends FieldValues,

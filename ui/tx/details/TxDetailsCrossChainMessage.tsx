@@ -1,6 +1,6 @@
 import React from 'react';
 
-import type { InterchainMessage } from '@luxfi/interchain-indexer-types';
+import type { InterchainMessage } from '@luxdao/interchain-indexer-types';
 
 import config from 'configs/app';
 import { mdash } from 'toolkit/utils/htmlEntities';

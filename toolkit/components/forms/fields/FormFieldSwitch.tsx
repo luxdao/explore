@@ -4,8 +4,8 @@ import { useController, useFormContext } from 'react-hook-form';
 
 import type { FormFieldPropsBase } from './types';
 
-import { Switch } from '@luxfi/ui/switch';
-import type { SwitchProps } from '@luxfi/ui/switch';
+import { Switch } from '@luxdao/ui/switch';
+import type { SwitchProps } from '@luxdao/ui/switch';
 
 export type FormFieldSwitchProps<
   FormFields extends FieldValues,

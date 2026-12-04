@@ -4,8 +4,8 @@ import React from 'react';
 import type { FormFields } from '../types';
 import type { PublicTagType } from 'types/api/addressMetadata';
 
-import type { SelectOption } from '@luxfi/ui/select';
-import { createListCollection } from '@luxfi/ui/select';
+import type { SelectOption } from '@luxdao/ui/select';
+import { createListCollection } from '@luxdao/ui/select';
 import { FormFieldSelect } from 'toolkit/components/forms/fields/FormFieldSelect';
 interface Props {
   index: number;

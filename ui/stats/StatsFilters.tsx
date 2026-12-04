@@ -1,9 +1,9 @@
 import React from 'react';
 
-import type * as stats from '@luxfi/stats-types';
+import type * as stats from '@luxdao/stats-types';
 import type { StatsIntervalIds } from 'types/client/stats';
 
-import { createListCollection, Select } from '@luxfi/ui/select';
+import { createListCollection, Select } from '@luxdao/ui/select';
 import { FilterInput } from 'toolkit/components/filters/FilterInput';
 import ChartIntervalSelect from 'ui/shared/chart/ChartIntervalSelect';
 

@@ -1,6 +1,6 @@
 import React from 'react';
 
-import { Rating } from '@luxfi/ui/rating';
+import { Rating } from '@luxdao/ui/rating';
 
 import { Section, Container, SectionHeader, SamplesStack, Sample } from './parts';
 

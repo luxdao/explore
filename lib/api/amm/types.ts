@@ -1,5 +1,5 @@
 // C-Chain AMM (Uniswap-V3-style concentrated-liquidity pools) subgraph types.
-// Source: the explorer's embedded luxfi/graph "amm" subgraph, served at
+// Source: the explorer's embedded lux.network/graph "amm" subgraph, served at
 // `${config.apis.general.endpoint}/v1/graph/cchain/amm/graphql`. Pools come
 // from the factory's PoolCreated event and swaps from each pool's Swap event.
 //

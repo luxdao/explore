@@ -34,7 +34,7 @@ export default defineConfig({
     }),
     dts({
       include: [
-        '../@luxfi/ui/**/*.tsx',
+        '../@luxdao/ui/**/*.tsx',
         '../theme/**/*.ts',
         '../components/**/*',
         '../utils/**/*.ts',
